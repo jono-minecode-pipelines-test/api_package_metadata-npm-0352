@@ -1,0 +1,74 @@
+{
+    "name": "1byte-react-design",
+    "version": "0.10.30",
+    "license": "MIT",
+    "_id": "1byte-react-design@0.10.30",
+    "maintainers": [
+        {
+            "name": "dev1byte",
+            "email": "npm@1bytesoftware.com"
+        }
+    ],
+    "dist": {
+        "shasum": "7f4cb80a12526fdf62c50d8f13d3619854618b76",
+        "tarball": "https://registry.npmjs.org/1byte-react-design/-/1byte-react-design-0.10.30.tgz",
+        "fileCount": 497,
+        "integrity": "sha512-+gOlAVP0PcQwG4mPzlXMP5isIDC1/a3hoIO18ge1GPHN/D9wlUBe8/mqMpcJKAlmJERsvfg8kKdZxqkiP0jimQ==",
+        "signatures": [
+            {
+                "sig": "MEYCIQCIzEmW+VsN8TQedHLJHaGwGgbiQj7sHHfY5ANqYTGqIAIhAMy64EjUXz4Fu0hQNvy12WECIIi35qG1fDd/BFUM/kdS",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 1898365
+    },
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "module": "dist/index.js",
+    "scripts": {
+        "test": "webpack --config webpack.config.js && yalc publish --push --no-scripts",
+        "build": "webpack --config webpack.config.js"
+    },
+    "_npmUser": {
+        "name": "dev1byte",
+        "email": "npm@1bytesoftware.com"
+    },
+    "description": "A React component library built with TypeScript, Antd, and Emotion. This library provides a set of reusable UI components that can be easily integrated into your React applications.",
+    "directories": {},
+    "dependencies": {
+        "antd": "^5.21.2",
+        "clsx": "^2.1.1",
+        "dayjs": "^1.11.13",
+        "react": "^18.3.1",
+        "polished": "^4.3.1",
+        "react-dom": "^18.3.1",
+        "@emotion/react": "^11.13.3",
+        "@emotion/styled": "^11.13.0",
+        "react-hook-form": "^7.53.0",
+        "react-router-dom": "^6.28.0"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "webpack": "^5.95.0",
+        "ts-loader": "^9.5.1",
+        "css-loader": "^7.1.2",
+        "typescript": "^5.6.2",
+        "@babel/core": "^7.25.2",
+        "webpack-cli": "^5.1.4",
+        "@types/react": "^18.3.10",
+        "babel-loader": "^9.2.1",
+        "style-loader": "^4.0.0",
+        "@types/react-dom": "^18.3.0",
+        "@babel/preset-env": "^7.25.4",
+        "webpack-dev-server": "^5.1.0",
+        "@babel/preset-react": "^7.24.7",
+        "tsconfig-paths-webpack-plugin": "^4.1.0"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1byte-react-design_0.10.30_1734263120877_0.46307359671679693",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

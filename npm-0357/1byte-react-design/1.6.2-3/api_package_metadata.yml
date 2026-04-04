@@ -1,0 +1,84 @@
+{
+    "name": "1byte-react-design",
+    "version": "1.6.2-3",
+    "license": "MIT",
+    "_id": "1byte-react-design@1.6.2-3",
+    "maintainers": [
+        {
+            "name": "dev1byte",
+            "email": "npmjs@1bytesoftware.com"
+        }
+    ],
+    "dist": {
+        "shasum": "6f194ebbee68b42760871ef5344a35547382277e",
+        "tarball": "https://registry.npmjs.org/1byte-react-design/-/1byte-react-design-1.6.2-3.tgz",
+        "fileCount": 328,
+        "integrity": "sha512-/BOg4+XEfZKD5BGb4LLry+gbdhIScwBL9oMWjU8/ovWekshBOidR2zrZECfcYkwAg3p7TOWLuD8RTf3qWo/aig==",
+        "signatures": [
+            {
+                "sig": "MEUCIQC6RyBUCj5JI661jAmcDjATvo4QF2j/0BI4G/kBIPv/5gIgFqVe1Fz1GPLKnb7BcPit0cYFIr0r+IS2P19iRi2DaBw=",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 4799772
+    },
+    "main": "dist/index.js",
+    "_from": "file:1byte-react-design-1.6.2-3.tgz",
+    "types": "dist/index.d.ts",
+    "module": "dist/index.js",
+    "scripts": {
+        "test": "yalc publish --push --no-scripts --files .",
+        "build": "webpack --config webpack.config.js"
+    },
+    "_npmUser": {
+        "name": "dev1byte",
+        "email": "npmjs@1bytesoftware.com"
+    },
+    "_resolved": "/private/var/folders/1k/y4lf6hvs6jgbzkxn8v_y4d7w0000gn/T/1f82f57cc64df99acc9b763768187a23/1byte-react-design-1.6.2-3.tgz",
+    "_integrity": "sha512-/BOg4+XEfZKD5BGb4LLry+gbdhIScwBL9oMWjU8/ovWekshBOidR2zrZECfcYkwAg3p7TOWLuD8RTf3qWo/aig==",
+    "_npmVersion": "10.2.4",
+    "description": "A React component library built with TypeScript, Antd, and Emotion. This library provides a set of reusable UI components that can be easily integrated into your React applications.",
+    "directories": {},
+    "_nodeVersion": "20.11.1",
+    "dependencies": {
+        "antd": "^5.21.2",
+        "clsx": "^2.1.1",
+        "dayjs": "^1.11.13",
+        "react": "^18.3.1",
+        "polished": "^4.3.1",
+        "react-dom": "^18.3.1",
+        "@dnd-kit/core": "^6.3.1",
+        "@emotion/react": "^11.13.3",
+        "@emotion/styled": "^11.13.0",
+        "react-hook-form": "^7.53.0",
+        "react-router-dom": "^6.28.0",
+        "@dnd-kit/sortable": "^10.0.0",
+        "@dnd-kit/modifiers": "^9.0.0",
+        "@dnd-kit/utilities": "^3.2.2"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "webpack": "^5.95.0",
+        "ts-loader": "^9.5.1",
+        "css-loader": "^7.1.2",
+        "typescript": "^5.6.2",
+        "@babel/core": "^7.25.2",
+        "webpack-cli": "^5.1.4",
+        "@types/react": "^18.3.10",
+        "babel-loader": "^9.2.1",
+        "style-loader": "^4.0.0",
+        "@types/react-dom": "^18.3.0",
+        "@babel/preset-env": "^7.25.4",
+        "webpack-dev-server": "^5.1.0",
+        "@babel/preset-react": "^7.24.7",
+        "webpack-bundle-analyzer": "^4.10.2",
+        "tsconfig-paths-webpack-plugin": "^4.1.0"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1byte-react-design_1.6.2-3_1757403791314_0.6751837998807526",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

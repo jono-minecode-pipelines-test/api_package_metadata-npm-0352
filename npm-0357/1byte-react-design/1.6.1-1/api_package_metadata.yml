@@ -1,0 +1,77 @@
+{
+    "name": "1byte-react-design",
+    "version": "1.6.1-1",
+    "license": "MIT",
+    "_id": "1byte-react-design@1.6.1-1",
+    "maintainers": [
+        {
+            "name": "dev1byte",
+            "email": "npmjs@1bytesoftware.com"
+        }
+    ],
+    "dist": {
+        "shasum": "50e2ec9828165834ab33933ac41470111d77d6d0",
+        "tarball": "https://registry.npmjs.org/1byte-react-design/-/1byte-react-design-1.6.1-1.tgz",
+        "fileCount": 394,
+        "integrity": "sha512-qOxX8YFc3Zt5KMyq0Y5u/rhC4xaSQl3b8bC+QVZ5LsC6toAIq4PZj+BsM+N1wrEKo8IiZzVio1xzZXaJcPlxOw==",
+        "signatures": [
+            {
+                "sig": "MEUCIDhkntW0TU3N/NAKhQtiM1HRn6uDAbu/3jsEmf5ZZp8DAiEAsZbuhEsQFy9x+ygDTImiQ/XyR2rxEUEQkzQPjoKfoYE=",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 2802951
+    },
+    "main": "dist/index.js",
+    "scripts": {
+        "test": "yalc publish --push --no-scripts --files .",
+        "build": "webpack --config webpack.config.js"
+    },
+    "_npmUser": {
+        "name": "dev1byte",
+        "email": "npmjs@1bytesoftware.com"
+    },
+    "description": "A React component library built with TypeScript, Antd, and Emotion. This library provides a set of reusable UI components that can be easily integrated into your React applications.",
+    "directories": {},
+    "dependencies": {
+        "antd": "^5.21.2",
+        "clsx": "^2.1.1",
+        "dayjs": "^1.11.13",
+        "react": "^18.3.1",
+        "polished": "^4.3.1",
+        "react-dom": "^18.3.1",
+        "@dnd-kit/core": "^6.3.1",
+        "@emotion/react": "^11.13.3",
+        "@emotion/styled": "^11.13.0",
+        "react-hook-form": "^7.53.0",
+        "react-router-dom": "^6.28.0",
+        "@dnd-kit/sortable": "^10.0.0",
+        "@dnd-kit/modifiers": "^9.0.0",
+        "@dnd-kit/utilities": "^3.2.2"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "webpack": "^5.95.0",
+        "ts-loader": "^9.5.1",
+        "css-loader": "^7.1.2",
+        "typescript": "^5.6.2",
+        "@babel/core": "^7.25.2",
+        "webpack-cli": "^5.1.4",
+        "@types/react": "^18.3.10",
+        "babel-loader": "^9.2.1",
+        "style-loader": "^4.0.0",
+        "@types/react-dom": "^18.3.0",
+        "@babel/preset-env": "^7.25.4",
+        "webpack-dev-server": "^5.1.0",
+        "@babel/preset-react": "^7.24.7",
+        "webpack-bundle-analyzer": "^4.10.2",
+        "tsconfig-paths-webpack-plugin": "^4.1.0"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1byte-react-design_1.6.1-1_1754448732012_0.2830044218616994",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

@@ -1,0 +1,69 @@
+{
+    "name": "1byte-react-design",
+    "version": "1.0.7",
+    "license": "MIT",
+    "_id": "1byte-react-design@1.0.7",
+    "maintainers": [
+        {
+            "name": "dev1byte",
+            "email": "npm@1bytesoftware.com"
+        }
+    ],
+    "dist": {
+        "shasum": "4f8d5fd25debd7ba45d05eb49f09adb51d6dd339",
+        "tarball": "https://registry.npmjs.org/1byte-react-design/-/1byte-react-design-1.0.7.tgz",
+        "fileCount": 82,
+        "integrity": "sha512-3bkf7EnEsfqa07YNNNDGHu00Ar3iI3aHG8baIPbNGlF4Qi5DxbGdFnLuYjZXqLAeivi3gGstUNMU7adbO7QQ+g==",
+        "signatures": [
+            {
+                "sig": "MEQCIEAFB2Ba6MIpvBDfhNP1sqWF8PwIqNADJaCotCrWxZPWAiB4SQ9UpSQaqHQIQTt6cWyJ7qE8n/di7SqHBzwyAWFtuw==",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 1680057
+    },
+    "main": "dist/index.js",
+    "types": "./dist/index.d.ts",
+    "scripts": {
+        "build": "webpack --config webpack.config.js"
+    },
+    "_npmUser": {
+        "name": "dev1byte",
+        "email": "npm@1bytesoftware.com"
+    },
+    "_npmVersion": "10.2.4",
+    "directories": {},
+    "_nodeVersion": "20.11.1",
+    "dependencies": {
+        "antd": "^5.21.2",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
+        "@emotion/react": "^11.13.3",
+        "@emotion/styled": "^11.13.0",
+        "react-hook-form": "^7.53.0"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "webpack": "^5.95.0",
+        "ts-loader": "^9.5.1",
+        "css-loader": "^7.1.2",
+        "typescript": "^5.6.2",
+        "@babel/core": "^7.25.2",
+        "webpack-cli": "^5.1.4",
+        "@types/react": "^18.3.10",
+        "babel-loader": "^9.2.1",
+        "style-loader": "^4.0.0",
+        "@types/react-dom": "^18.3.0",
+        "@babel/preset-env": "^7.25.4",
+        "webpack-dev-server": "^5.1.0",
+        "@babel/preset-react": "^7.24.7",
+        "tsconfig-paths-webpack-plugin": "^4.1.0"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1byte-react-design_1.0.7_1727892153698_0.8405156454219613",
+        "host": "s3://npm-registry-packages"
+    }
+}
