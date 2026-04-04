@@ -1,0 +1,47 @@
+{
+    "name": "02npmpublish",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "02npmpublish@1.0.0",
+    "_nodeVersion": "14.4.0",
+    "_npmVersion": "6.14.5",
+    "dist": {
+        "integrity": "sha512-WsiKw/Fty30MWf3Uk5f/5RpRpnd9zB1iZTSdAAwusESf+JgWpt8GegapszUQX8bar7gqwGZSoIoWaJOpQaqFhw==",
+        "shasum": "62930544733693b2cba72615b4979898798f5486",
+        "tarball": "https://registry.npmjs.org/02npmpublish/-/02npmpublish-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 442,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJg29mNCRA9TVsSAnZWagAAjlYP/1pwh7atzsql55iikBL/\ndXmdGGCzkMR7dra9onpWv9uHz7zIEWl5AgQohQesR7SGrjRgba+DLC98RlB5\nnuiKwmifk1AXHUWoUueiEW0aa2nAsh3x6kO5KiNwkobfH/zSG/FSvuMxX/2t\naIehEtAafukcaaCilEi66IckU9QQy+tOBgJP8fso5CAlZenyhtMqThOlY5v3\nggiODOexFqWoq+m1qqGn66DpT1R4U09YchZXLfiUJneEk9l1SV/SlRtwxuPK\nTPpaobuEwK3l20pmUCNWlFNtNZd0U2OmLgwgeUOt1kzpiVV5HYfid2LuF7ud\naoZRTOrfG/P2uw0wtoyaWzPKgUFO15V/KmVqEzdbyp1bNqLyM5xYQEgKMVsL\nTnJyZczb9jkw85ATHwzKeBmpq+tYqOLf2y/kaVRVGIRxL4ygPPSliUNs/gbC\nlhPq2dCoqnWa6UXAkZkft1Vl/lWMO9wKSdollI37Fj8nPAEK+vueSf1eWlJi\nz3wdbLSjI3lUKvKiCZitAVmdUL9j/Ys8R7JHP2sOb1XgliCtFoul/qKhjLQ6\nQQktdaFY/z0pT2uwPZzY1fnr+Uf/VE8vpL2Mp+ENJZTOb7P4jXq2/qQoinh9\nQtj+yx9sTQ+svGlnQWAL8d6fKQI+n3TJDPelPzfkjpExOKqtbyp2a4SrincO\n/LSx\r\n=CcCa\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCvos7kv127NpBlXxeF6YlY4IXIjDsTKbBNZVRvOSzAPgIhAIdHVi6W8VcAj8X/oaPHf9dlS1u2kcobb7/mx060bjwe"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "yuye029",
+        "email": "834919044@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "yuye029",
+            "email": "834919044@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02npmpublish_1.0.0_1625020812696_0.9266498614295877"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,43 @@
+{
+    "name": "--use-store-server",
+    "version": "0.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "--use-store-server@0.0.0",
+    "_nodeVersion": "22.7.0",
+    "_npmVersion": "10.8.2",
+    "dist": {
+        "integrity": "sha512-NxID21DYt8oX9Zpo+GXSU7NOxNGyJRWWXzNFLG5oJU0lSis0TtaTOPIj4a4eXvspe2/mlGuQNPj2EnyWg6Lpxg==",
+        "shasum": "ef5daf20ce2bec0b64dab123213b0a6b919bad02",
+        "tarball": "https://registry.npmjs.org/--use-store-server/-/--use-store-server-0.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 232,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCxfJYcnmUDEm2+FK9VTDR55n7F2cg4fqJDi8e5IcGDnAIhALT9miA2Bo+lG4tHFXbhSeu5B0FFKmQlamzA9hPjKxP+"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kikobeats",
+        "email": "josefrancisco.verdu@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kikobeats",
+            "email": "josefrancisco.verdu@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/--use-store-server_0.0.0_1725223478764_0.3236350762753175"
+    },
+    "_hasShrinkwrap": false
+}

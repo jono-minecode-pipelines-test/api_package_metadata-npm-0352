@@ -1,0 +1,55 @@
+{
+    "name": "-m7ra3-calculator",
+    "version": "1.0.0",
+    "description": "a simple-calculator with TypeSript, Node.js and Inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "-m7ra3-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "ABIHA"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "-m7ra3-calculator@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-UcyPWenh7aGBVIGLAkJer8GRWWm8CFiThklgwKIGFIXxSQnLiFGwc4+3OqqPEppsGX78+wyZLN1vOnD88YJPGw==",
+        "shasum": "68d9ddebc67e6f6e17a1423cd03ce0bf4a7d6383",
+        "tarball": "https://registry.npmjs.org/-m7ra3-calculator/-/-m7ra3-calculator-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14732,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIA2I/MXrWcyo69MMaSN/fSO+KN4rvL426Zo1ffwGXNWqAiBZynr0aM6b5riq4ehGNekkXgwOt+M/lBa2QrbQ/xBtgA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "abihahmed",
+        "email": "kaleemahmed01234@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "abihahmed",
+            "email": "kaleemahmed01234@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-m7ra3-calculator_1.0.0_1710965394122_0.14743214410518446"
+    },
+    "_hasShrinkwrap": false
+}

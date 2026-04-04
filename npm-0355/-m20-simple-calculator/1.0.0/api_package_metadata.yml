@@ -1,0 +1,53 @@
+{
+    "name": "-m20-simple-calculator",
+    "type": "module",
+    "version": "1.0.0",
+    "description": "A simple calculator with typescript, node.js and inquirer",
+    "main": "index.js",
+    "bin": {
+        "-m20-simple-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "-m20-simple-calculator@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-e2rp9mq2eFj2Okni/VNwatyiDO92yc7o2h5tQ4MVRoRO5wtNZLN4VS0Pfcz9rNdeKjG4q4z/CTuXSALaqQ05oQ==",
+        "shasum": "6baa6c7c7c3edfa44b518b3c7b721e574e2786ea",
+        "tarball": "https://registry.npmjs.org/-m20-simple-calculator/-/-m20-simple-calculator-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14712,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIH2EgyR2/I7sQeizGHLIe46y0Jd5pspmdSsWwUQT09oTAiAzXhc2fRl2i+FxUe/2ofwcrvd8bW7LgKO/EQco9r7FiQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "marium02",
+        "email": "Mariumhaseeb20@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "marium02",
+            "email": "Mariumhaseeb20@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-m20-simple-calculator_1.0.0_1711046485844_0.4672650157765179"
+    },
+    "_hasShrinkwrap": false
+}

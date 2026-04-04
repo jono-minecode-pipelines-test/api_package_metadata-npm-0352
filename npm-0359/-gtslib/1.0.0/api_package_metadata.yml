@@ -1,0 +1,51 @@
+{
+    "name": "-gtslib",
+    "version": "1.0.0",
+    "description": "@satoki00",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "postinstall": "node index.js"
+    },
+    "keywords": [
+        "hack"
+    ],
+    "author": {
+        "name": "Satoki",
+        "email": "t.satoki111@gmail.com",
+        "url": "https://github.com/satoki"
+    },
+    "license": "ISC",
+    "_id": "-gtslib@1.0.0",
+    "_nodeVersion": "21.1.0",
+    "_npmVersion": "10.2.0",
+    "dist": {
+        "integrity": "sha512-I+Ij7Oz1yKEPFSirta9/xTq4V+NOEa6wSAv2ubt3k77rT0COcqRkY4qJea3e25SxQEwzgSvUdnoNbE244X1Wpg==",
+        "shasum": "12bf43444060878150c1200aa4591ad43da07cc1",
+        "tarball": "https://registry.npmjs.org/-gtslib/-/-gtslib-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 678,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDlwPG60OtKGIQwGaA0SvQgjtOU02dK7nz3kG6YYxfFBgIhAJDOdT2Oj8wi3KI2pmjK0Z5PaixIzSi749ncKiw5e9B7"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "satoki00",
+        "email": "t.satoki111@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "satoki00",
+            "email": "t.satoki111@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-gtslib_1.0.0_1721274029011_0.7333525290223788"
+    },
+    "_hasShrinkwrap": false
+}
