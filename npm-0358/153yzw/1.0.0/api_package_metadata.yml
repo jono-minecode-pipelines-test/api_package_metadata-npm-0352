@@ -1,0 +1,46 @@
+{
+    "name": "153yzw",
+    "version": "1.0.0",
+    "description": "\u6d4b\u8bd5\u7684\u5305",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Yzw"
+    },
+    "license": "ISC",
+    "_id": "153yzw@1.0.0",
+    "_nodeVersion": "18.12.1",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-3UEQx9DctIEJrl8HGRxJi4BOfNHl0yacG/iavrQ9SqZDsx3yRgTJOG9JA2z6ljc5rcmCBC3eGwQjYIJCV4Yhvw==",
+        "shasum": "96a50a72cb0e62f2b3feae4ebe0e89df05e36d81",
+        "tarball": "https://registry.npmjs.org/153yzw/-/153yzw-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 497,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCfvpQFR9YpgCNmL/nJmqKlqkuUhXBQeK89c6BXFhgD5wIgKRWjLufThILs+Y9nbChESjxVusaUp7/OstPVhadQHRQ="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjfJwiACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmottA/+Jf6wVPydFa7Qtxvw1cthCKeuYCaZ5iLkZus4Hqh7uaCdozQg\r\nEediMGp6SR12YIbu5/RtdDhnRczwZEy8pZtBCoQU8iFDF2H0Jm+byRGTkeqR\r\n59a8SfN5Jsd1OT1ugasKkaBmHazrVAtf+vYy1lir1csm6c4ve8C5O+c1ptP1\r\nEXv/2YIi1H6b/JdnZpX5TgDYs+yvSK/mfns1QykhtPeD/Qq5pLYBhctkW8rq\r\n3Gpo9cUSQdOBa4b81GXTU+jY2GHrjaZsiPkjBVpbOXxD7o6miP+3Q7BWPxdB\r\nxgep969eLfMvSzLdQOqmXZFKJJp7gjbCY0MwZHH6EqmGQKIQqGFENTx+yUxc\r\ntoXxwZllVfjfI5ovHx/juOkRSNRNQvpUmLQmgwfCtUJvr0xpHwqznZfNY4RW\r\n1Zrco50e+VzlioBLdq1I74tkbzCnsEXyLsKobY0YP07fU3YkGdUK9DHhzAW1\r\neRA6rGSeVe++GgcHjWwtDka+DSQ4QYB28sckXdFfxYFf7O0mr90dwd5exf1B\r\neKbR3zRxqTWubA4FSVedIp6VV7tj1L84Ye6l23VLy+YLtxl7G78bW+Eg+ehO\r\nBm9Fl3Seoyjz+sWTWlCeiGV1XtvC/J+CSIi+k0+RbhZSuHUZa/6SVG16Kl9d\r\nZDug4vaheffs36iISA/lNlAGT4AlwsYPq50=\r\n=Rwy0\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "yzw_",
+        "email": "4810781@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "yzw_",
+            "email": "4810781@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/153yzw_1.0.0_1669110818449_0.8436039870497987"
+    },
+    "_hasShrinkwrap": false
+}

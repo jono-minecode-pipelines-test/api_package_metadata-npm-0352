@@ -1,0 +1,56 @@
+{
+    "name": "147-mama-cli-number-_gussessing",
+    "version": "1.0.0",
+    "description": "This is a number_guessing game",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "147-mama-cli-number-_gussessing": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Shabana"
+    },
+    "license": "MIT",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.11"
+    },
+    "dependencies": {
+        "inquirer": "^9.2.21"
+    },
+    "_id": "147-mama-cli-number-_gussessing@1.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-mvryUQK3XzY+G/OTDg2Hv7U48W9mv7rbdtu3xrCOmjcebZ8LQF41SjPYEVyzffoJnG4I/KSRLNWN59PM3fyo9g==",
+        "shasum": "3d8c3a1f252200db2c00621607fc8ec917ff6d3b",
+        "tarball": "https://registry.npmjs.org/147-mama-cli-number-_gussessing/-/147-mama-cli-number-_gussessing-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13736,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCi2knwso7YNpISShlsde26wagBxnLG9RpznoeoTgApvAIhALtRAFRPAr0ZrB5VGik+UOJ8W3j0l/kPZhI5CmUjH5HG"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "shabana_12",
+        "email": "shabanabasra8@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "shabana_12",
+            "email": "shabanabasra8@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/147-mama-cli-number-_gussessing_1.0.0_1716122823370_0.5532854375435199"
+    },
+    "_hasShrinkwrap": false
+}
