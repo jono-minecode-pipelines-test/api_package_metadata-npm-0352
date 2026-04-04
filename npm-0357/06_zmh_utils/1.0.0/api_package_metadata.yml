@@ -1,0 +1,47 @@
+{
+    "name": "06_zmh_utils",
+    "version": "1.0.0",
+    "description": "a javascript utils",
+    "main": "index.js",
+    "keywords": [
+        "math",
+        "format"
+    ],
+    "author": {
+        "name": "zmh"
+    },
+    "license": "MIT",
+    "_id": "06_zmh_utils@1.0.0",
+    "_nodeVersion": "16.17.0",
+    "_npmVersion": "8.15.0",
+    "dist": {
+        "integrity": "sha512-q5JuFhS7xUmGj/MkcdJBSIIE45eSqcQTGHbT2znn4kCZCSdPIcEtqnCrsd6obKVf9NX+FJ2yrpSgni0h81ydSQ==",
+        "shasum": "a58a97dda3a5eb7f668279b49477cd54446f6473",
+        "tarball": "https://registry.npmjs.org/06_zmh_utils/-/06_zmh_utils-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 506,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDa1lNxOVpgrK6ha2GD0Bf73b/4qhn+zyOO20dCdXOrawIgEqFhVxU8EElNMQJwF2x25EUq76lSogYfRSiqGEy6Pr0="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjUrZ4ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqZNg/+I9j8S/wSwMGYUlCWmm1qLrlX1Oz4T87zxGTzTjSJfbYMtT5f\r\nREuxdg0WDmQGcQYUBMQ7IaJD9q+wTvEp4vx/RoG8eHKXsjPbs8Liy1cZ20n5\r\nZ0AAwdGcZ4++5Pb2NekynHaolgIUow1+Mo7QPNfUktsBn47qzEad92LLuXpF\r\nPItrVK8zLMsCqLSo4DKIoIHCYU2Rv3NNBUCVZOdw1lNZHYQm+EKtrcYXLgzG\r\npIKkAb0dequ+Gqlw56C6Ea0E0f+SNublGNiIDgBbl2pvMBKcQ4Lnt+6l8/BR\r\nh6tw4FCKunhgoDMLYNw+kSu0R94tHYUiImDbMrBvkAu8TH0mnt3NuRdfZIIO\r\nQO83olqnbqDOSt9LyOPVAJkXYRobrIuPrbqVRgeNuOyuc6gp0pXubOYUaHTN\r\nkWH4gQeiOEzvaN/TWIBUKAySzEjQqROM1G4ParCKuhk3Qcmll49dH5jjXheE\r\nzy4AH9ehNah4J3mjEL+eyk1WxX3D4vvPIpPWEs+udNqlWNDcvDqkEuGvVtnW\r\niwEheoN1rCOI9L2EV5yQfad6wDZ8xOX4zeoqFJfXsV9s9z1T6wmuvrScnSX9\r\nXV/GCOCsV2k9Dm5IW7gniKaE0tl6TfjdTyoVUCTmFfTZO+c7G/ulDhOvco54\r\n84y2Vit1+S8t/bHUw+rKZejH7y9Wz7b6COU=\r\n=jsMw\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "coderzmh",
+        "email": "zmh18662213489@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "coderzmh",
+            "email": "zmh18662213489@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06_zmh_utils_1.0.0_1666365048544_0.6721444028852823"
+    },
+    "_hasShrinkwrap": false
+}

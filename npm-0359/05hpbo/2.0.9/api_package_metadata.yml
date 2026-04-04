@@ -1,0 +1,45 @@
+{
+    "name": "05hpbo",
+    "version": "2.0.9",
+    "description": "05hpbo",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "williamjones688t"
+    },
+    "license": "ISC",
+    "_id": "05hpbo@2.0.9",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-OpwaGT8IYRn/XprS1h2a0AAvg8EgkDfgjMQm9s366SeAH92arTQldk698UBcMRK2CrfG1qyfV2ip31BbHxs4Bg==",
+        "shasum": "d1e4a3ee0ded68e25b916ba9690a854977e4d4a6",
+        "tarball": "https://registry.npmjs.org/05hpbo/-/05hpbo-2.0.9.tgz",
+        "fileCount": 2,
+        "unpackedSize": 781,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDmqMrhvI+nK9aUqKWlqOVjJYAS3QCov1g0aXntQlua7AiBdbGdv4aFbLRss74QOIoYDbVJFK8LENNrk+diXgqw0ag=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "williamjones688t",
+        "email": "williamjones688t@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "williamjones688t",
+            "email": "williamjones688t@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/05hpbo_2.0.9_1683468549741_0.010391734527192886"
+    },
+    "_hasShrinkwrap": false
+}

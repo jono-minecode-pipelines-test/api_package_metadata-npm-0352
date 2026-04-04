@@ -1,0 +1,57 @@
+{
+    "devDependencies": {
+        "@types/chalk": "^2.2.0",
+        "@types/inquirer": "^9.0.3",
+        "@types/random-item": "^2.0.0"
+    },
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.10",
+        "random-item": "^4.0.1"
+    },
+    "name": "07_adventure_game_ss",
+    "version": "1.0.0",
+    "type": "module",
+    "bin": {
+        "07_adventure_game_ss": "index.js"
+    },
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "07_adventure_game_ss@1.0.0",
+    "gitHead": "90472a936a75d5c2059aeac66796999ab5586608",
+    "_nodeVersion": "18.17.0",
+    "_npmVersion": "9.8.0",
+    "dist": {
+        "integrity": "sha512-qQNQ7hf30PyqM5hnDp7k5F9DMSJYqLREUTrKB51SMhpm8LoAPb6n0Ss3ys61vcBpPJ0JQSRatr+WwPz1t63hiQ==",
+        "shasum": "2930a590828070c0e3cd0413d49652708b8b1dc7",
+        "tarball": "https://registry.npmjs.org/07_adventure_game_ss/-/07_adventure_game_ss-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 22564,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCMVMvgE7RUwtm2PDxoim9mfweqFWQQoZrSYxtNSEEf6wIgK7xjvXPt3vz5yTkbLR7Yo+ViTQltgF4MluA8cshEnEY="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "aaaaaaa00111111",
+        "email": "faizanoleka@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "aaaaaaa00111111",
+            "email": "faizanoleka@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/07_adventure_game_ss_1.0.0_1691631664558_0.6364286542274784"
+    },
+    "_hasShrinkwrap": false
+}

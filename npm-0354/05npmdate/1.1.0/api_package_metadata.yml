@@ -1,0 +1,45 @@
+{
+    "name": "05npmdate",
+    "version": "1.1.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "05npmdate@1.1.0",
+    "_nodeVersion": "12.9.1",
+    "_npmVersion": "6.10.2",
+    "dist": {
+        "integrity": "sha512-DGgygeU89Uq4tQZutcIoC/zxKBo7yKkX91edybqFQVQ1m2IEEReCOmAy2kDsLruariIiQkz/xUB3HRVH154K5Q==",
+        "shasum": "d09a09127c41c5e4d6972def50a30bf55691ee74",
+        "tarball": "https://registry.npmjs.org/05npmdate/-/05npmdate-1.1.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 1435,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgo+IYCRA9TVsSAnZWagAAFkwP/Rbj6J7nhnruV59GHVEP\nN7/4LS+iay4WewdJ3HqAemhdk7B5lqZQ3Kwqa7B10qpO2ZkLe3+pYYQke1CB\nxSrzOX3QeMwuQqN/wfiOA+eKDPvAWttaylQrrQ+z+17+jVlQnAh72et/vJ+o\nfuRQYskAB8V96fsZTbb3owIVkOwQjL17017tNwMQJbiR+/xkp6+MQHYzs5gK\nZsJWzyISR0tPOPU/BHu8EMTxim+kSidqI5Qg8yPoMZT7s2y2u+4AmFXMtVcO\nOM4zThq2Jgk+ZtH1a5lAqffqpBb18kaU/2bUdeb9mZ637G/XDa8lojsnb/j3\n9wWRzb8vSVbUvmSqWfHMsCQQF7iyQsjX7qCBOaVXelCNRhJcURDdUUSUXSzj\ntRRzflHvuIrHWiUohDhVJh9B2sLhTLk0k4UtYq0BdQ8VWXj7VoqkboCGco14\nIkUmN3BWMWLIdhVuYY65QGajKYJjIduWR0q0FplqEvg6NVGJMv8DZAYEH9DJ\n/ZjrHl9sDkcp/cti9cUwZ0bYj7h/9cwPqZCImrG/JcYn528uDtcOkwYp3tBX\nG9AOLsNI+JPENp6TjnhnYlDklor2u+9tjgZS2m6Y4Nu1O2UpKF8q2qaWpL7t\nyYgSVdjKQN1NGPbdnTHf/R+qMpC/vGEJuSXry/zAnG0n1sKqrGRPRDKjB/4X\nZJHl\r\n=hOAu\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIH8MjUj5K/wdL6xJLd2IhKO3FucVVi2E+dUof1I+PH7TAiByCIaOMecp+3SU/CzTBRbdo7j5ns3zrDRYaT2lnpkQBw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "hl13",
+        "email": "1984708354@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hl13",
+            "email": "1984708354@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/05npmdate_1.1.0_1621352983999_0.7615218885894501"
+    },
+    "_hasShrinkwrap": false
+}

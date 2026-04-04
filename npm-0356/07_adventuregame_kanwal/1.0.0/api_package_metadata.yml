@@ -1,0 +1,52 @@
+{
+    "name": "07_adventuregame_kanwal",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "07_adventuregame_kanwal": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.23"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "07_adventuregame_kanwal@1.0.0",
+    "_nodeVersion": "20.10.0",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-dq010bP81mZp+2h8/2KZvoerneE85G2CigM3vNBWJwKovOyndyiranQ5xAHyqxo/v8Nh1Y3BUF0boWYrBXXRgw==",
+        "shasum": "9532e1ee6736815d513d0dbb7b289ee29b8021c5",
+        "tarball": "https://registry.npmjs.org/07_adventuregame_kanwal/-/07_adventuregame_kanwal-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 17533,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICYxGqaKeNS3rkxGkQOmx+hQ+E1/elJ9DIynuZdeyEDeAiAEJ1f29pq+E7oz/tfjpqxT4TlH0WpMfaRBwtqMZfTsqw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kanwal23454",
+        "email": "kanwalshehz64@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kanwal23454",
+            "email": "kanwalshehz64@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/07_adventuregame_kanwal_1.0.0_1718824646225_0.15871521410891232"
+    },
+    "_hasShrinkwrap": false
+}

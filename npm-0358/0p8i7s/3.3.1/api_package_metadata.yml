@@ -1,0 +1,45 @@
+{
+    "name": "0p8i7s",
+    "version": "3.3.1",
+    "description": "0p8i7s",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "kevinroberts878t"
+    },
+    "license": "ISC",
+    "_id": "0p8i7s@3.3.1",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-oGLA+lTkH+ngu41u0Mjo6kYxRmzPrYitPP3Glt00aI9pHAN2o3Q/LS3b39zIFCMSXW17k/+baxzaR+ZSR/w+tA==",
+        "shasum": "50c4f146b779fb03f005250f7b7c89be34cfefb4",
+        "tarball": "https://registry.npmjs.org/0p8i7s/-/0p8i7s-3.3.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 854,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCKhqjvFLNp0uh0eKO+gI2E3I3TQ717aVRmBRd6EZpxSAIgWQqv1Al2+s3YjpyZIv5+QgU18qc8P20QbClkrfZ6dQY="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kevinroberts878t",
+        "email": "kevinroberts878t@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kevinroberts878t",
+            "email": "kevinroberts878t@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0p8i7s_3.3.1_1683403915188_0.1060564340399135"
+    },
+    "_hasShrinkwrap": false
+}

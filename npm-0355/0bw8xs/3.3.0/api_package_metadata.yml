@@ -1,0 +1,45 @@
+{
+    "name": "0bw8xs",
+    "version": "3.3.0",
+    "description": "0bw8xs",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "michaelrodriguez62no"
+    },
+    "license": "ISC",
+    "_id": "0bw8xs@3.3.0",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-a4I/OXz4q9KLi+fSDUQ01n/tiC/X2mSyjpt4IYud/1e/BifToCJvnP7yN7cph9AUtluZuuFWKQfWAhddtBhO+Q==",
+        "shasum": "a91b3d67ab608adc8aeb7a2680ebeaf403940380",
+        "tarball": "https://registry.npmjs.org/0bw8xs/-/0bw8xs-3.3.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 853,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCUn8KscAxdaUU6hb2tpxLa9JSPwAB60ZkXq2stpPnDUgIgE445iZa8HI+JOJLm4DeBhQDBdnxnRV/hw+8/tCdEI08="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "michaelrodriguez62no",
+        "email": "michaelrodriguez62no@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "michaelrodriguez62no",
+            "email": "michaelrodriguez62no@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0bw8xs_3.3.0_1683450005781_0.06905603293100326"
+    },
+    "_hasShrinkwrap": false
+}

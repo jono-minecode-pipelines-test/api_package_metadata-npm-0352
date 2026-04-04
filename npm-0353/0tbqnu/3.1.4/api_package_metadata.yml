@@ -1,0 +1,45 @@
+{
+    "name": "0tbqnu",
+    "version": "3.1.4",
+    "description": "0tbqnu",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "markjones43tc"
+    },
+    "license": "ISC",
+    "_id": "0tbqnu@3.1.4",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-diYU+h9KWhN53ni/oBw8mt+G+l4YqYaQRvTXjaZHi+MC9n/Yo3d21lzZSS8dK+uDVricTv+x0nd6KxVdvk/3zg==",
+        "shasum": "4a5c9532fc0f9ea892c8ca62d22e66cb738233f9",
+        "tarball": "https://registry.npmjs.org/0tbqnu/-/0tbqnu-3.1.4.tgz",
+        "fileCount": 2,
+        "unpackedSize": 851,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCM6pWJzRLBLE7L5Rupb4Xxc1UDYO12veu3DcOVU3ZcFwIgRAzCTkOl+bL44IUsiumPNGeORqwkMXE138yxKXwki+w="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "markjones43tc",
+        "email": "markjones43tc@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "markjones43tc",
+            "email": "markjones43tc@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0tbqnu_3.1.4_1683371556440_0.47798277810249834"
+    },
+    "_hasShrinkwrap": false
+}
