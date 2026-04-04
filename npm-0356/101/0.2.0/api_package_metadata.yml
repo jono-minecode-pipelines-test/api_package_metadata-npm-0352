@@ -1,0 +1,66 @@
+{
+    "name": "101",
+    "version": "0.2.0",
+    "description": "common javascript utils that can be required selectively that assume es5+",
+    "main": "index.js",
+    "scripts": {
+        "test": "lab -c test",
+        "test-watch": "nodemon --exec lab -c test"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/tjmehta/101"
+    },
+    "keywords": [
+        "utils",
+        "js",
+        "helpers",
+        "functional",
+        "pick",
+        "pluck",
+        "map",
+        "array",
+        "object",
+        "string"
+    ],
+    "author": {
+        "name": "Tejesh Mehta"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/tjmehta/101/issues"
+    },
+    "homepage": "https://github.com/tjmehta/101",
+    "devDependencies": {
+        "lab": "~3.0.1"
+    },
+    "dependencies": {
+        "deep-eql": "^0.1.3",
+        "keypather": "^1.5.1"
+    },
+    "_id": "101@0.2.0",
+    "dist": {
+        "shasum": "e5b7b6362bea5e6123c78b9c81938bed4fe49dfe",
+        "tarball": "https://registry.npmjs.org/101/-/101-0.2.0.tgz",
+        "integrity": "sha512-SZOpyv/2530v4HUZkNYUE+rkIkDcDaUKBF9Vx1l2wLbhEwmYheW/1lhO1nO53LDJnPJE35f+zvE4pc/0bw3tTA==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHdUSDlJ09CnwgLMYbv7tGjoVMSiNUJADpVr8VEz7ythAiAlCvJnrYmMf/nReOK2vaYp4l9YolX4s791ndA9dws+Bg=="
+            }
+        ]
+    },
+    "_from": ".",
+    "_npmVersion": "1.4.3",
+    "_npmUser": {
+        "name": "tjmehta",
+        "email": "tj_mehta@hotmail.com"
+    },
+    "maintainers": [
+        {
+            "name": "tjmehta",
+            "email": "tj_mehta@hotmail.com"
+        }
+    ],
+    "directories": {}
+}

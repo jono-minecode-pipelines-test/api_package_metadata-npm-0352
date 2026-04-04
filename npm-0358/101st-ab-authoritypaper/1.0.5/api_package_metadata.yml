@@ -1,0 +1,55 @@
+{
+    "name": "101st-ab-authoritypaper",
+    "version": "1.0.5",
+    "description": "Software for generating Authority Paper documents. USM 1940's",
+    "main": "src/index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "plainenglish"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "dedent": "^0.7.0",
+        "inquirer": "^8.2.4",
+        "pdfkit": "^0.13.0",
+        "yargs": "^17.5.1"
+    },
+    "bin": {
+        "authoritypaper": "src/index.js"
+    },
+    "_id": "101st-ab-authoritypaper@1.0.5",
+    "_nodeVersion": "16.10.0",
+    "_npmVersion": "7.24.0",
+    "dist": {
+        "integrity": "sha512-om7zZ6jCfvGLLaPb85BU774TQr9ozD7VH4feZgUWm2C29UvynlC06dp4Dp6zn01IEKDxnrD4SK5cbJYxD78TkA==",
+        "shasum": "3d59fb06bab3847bc390609ded9253a6b8cea5f5",
+        "tarball": "https://registry.npmjs.org/101st-ab-authoritypaper/-/101st-ab-authoritypaper-1.0.5.tgz",
+        "fileCount": 9,
+        "unpackedSize": 656771,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICt0bxGV24K4iJzfiWn4eLeAoh/rS5Cn4mOW9CdZTi7nAiAc3SoWWZH9Udj+PtGV2MGkUIWktuGYi5TygW2R5I9tBg=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiimPlACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmr+zxAAk5XubShczv8ghyWP0IkXFYdg+4p6rRI7Zo0HFFxlcE0/1X8F\r\nMlryf9jUUnloTTJB5LbuU+sK7vDAU/BykvEKBjTQOIViS3Ydiotr0ZW/JTWn\r\nPWtVSdCQcAbw8Mtmc7/Whdx+k4Mb5nM2qSA8ILDOQtwI6it1GabxqPVAjS1M\r\nbzkQHc756Go/RsEYvDEElTS876ULXgwNYGcYxchX8rAc142wj6Gn3VlWgmvf\r\nd5mWqmDnU4n3BMtaaabEDCuClUPAjMcVFGEIdR33WFe+/X2jnKa+HmOa0g/+\r\nY8f1lci983pFMq10Orehq56bz3AxdGy6pGXHB3Q4Yti/p5rn+ddVY9Q9rFyr\r\nxFyWZzbJ1UMMfPprRxKBeYBBlECYX9nNXyQPq++Umhf4sliiBO4dQY1bLMgv\r\nrZI/DJPYHZA69BgugJJ1JlFeiLkOO8PIoe+CP4HQIPWUAhfyFkpegI1CQza3\r\n/waLc8Ri6WGzVYJVXsm5kscGb+3MQ/kC0Y7lMCNNGBvPR6kVP0Buz9Wotxmk\r\nnaNCkGGdwlnKgwF5SFdiT5dh1Lq4kqCwDta5Y0IUPfWX/vM2O/246mmLESWl\r\nmVusIhiAC0KlLlWfEhhgEJSFBVyK17uyhgBhHl6b6Yy2vH7xUPMKbHaf82/T\r\nCQnhfa7SJ8vKBOXsT+Q2qF/hu1mXj3PcyUQ=\r\n=2MH5\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "plainenglish",
+        "email": "plain@plainenglish.xyz"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "plainenglish",
+            "email": "plain@plainenglish.xyz"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/101st-ab-authoritypaper_1.0.5_1653236709190_0.5653723534197803"
+    },
+    "_hasShrinkwrap": false
+}

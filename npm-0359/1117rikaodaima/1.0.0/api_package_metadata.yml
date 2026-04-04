@@ -1,0 +1,45 @@
+{
+    "name": "1117rikaodaima",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1117rikaodaima@1.0.0",
+    "_nodeVersion": "16.13.0",
+    "_npmVersion": "8.1.0",
+    "dist": {
+        "integrity": "sha512-UvMy2/bdk0boc8RQVZDcELT+KyVZkr23J/cPY1E1iaBr4ADetvhmvWPRwwkQHSSoTOT3e69HLxtjKxcPU0CpWg==",
+        "shasum": "052702939e963d2db2c9771bbf78b71c4f018a4a",
+        "tarball": "https://registry.npmjs.org/1117rikaodaima/-/1117rikaodaima-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 701,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhlEgLCRA9TVsSAnZWagAA0GAP/2usDclOOg4bCVpF7w0C\nmapdHJG2UDrN8rbBg3agoAM41w7c2pvN/LtcPERWHma67tU8nfHEQu3G+Vac\nCw8PlcxmaVL5egaFb7fWTxlMxfIC++uANjTt3VbmS3+jLEGkqKF6M0i0dUQw\ntoZdSd2yLHnpLU19Aljf1c3KpcmMcQ87ETdbXTqXFzVXUihSlhnVv/NHzbBm\nJKipKv/WF9boSurGwak9jPJKdl0e31sTlLszkHeG5PLKDRoM3S8lXFEZ47SE\n8vRf/VKmAxnLLX0NNH3GepT3oh3hs/fj/bao0x8ejWj+OtAdUVnH/LznB220\nVKmjurzOX65N8MgSajZFZieL8DrZiUJC9FMgByd/miORRTHe6B/1ZvHwZ5Sa\nheIOcfRvMR063xehd0OP/mFRVQBYVK4/XPpHNmz9giIiAlK2J6YTbMXE1+py\nrn3r5e+nk0GITbbMpgZe5psaVBBi6vZDWwf4ixag2MZI9QfIfVg59LrHQgS6\n4+dhGF4z1jsxs2TvWngy3uSwFpj3Fd6ADzN+LPYSDkJngozQD60squ263QSU\n6mnrMXAg+QTxE8nsKXBZeLm9O617IQNxSjrdeNIzON934hiY72VdsVff4wbX\nNUTM9UrNIRpYWN5n1vznR/VJlRy+o6OdfgKqh+8NboDp0Hbk5a2msjjDpUuC\nXQQH\r\n=koWC\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQC5Dr4sn3lsCbVWiizEeJ0iUL9bWMwllFDIaiBGlmYeewIgWJSWWf665JSfjJ5WJl2qjaLuxnDZo3kkOhTO0SI5Ljw="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "tb2892596941",
+        "email": "2892596941@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "tb2892596941",
+            "email": "2892596941@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1117rikaodaima_1.0.0_1637107722852_0.26924621035732277"
+    },
+    "_hasShrinkwrap": false
+}

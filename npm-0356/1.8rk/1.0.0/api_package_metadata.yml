@@ -1,0 +1,48 @@
+{
+    "name": "1.8rk",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "bin": {
+        "bw-cli": "bin/command.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1.8rk@1.0.0",
+    "_nodeVersion": "14.9.0",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-AojPcrLjXhiGjdTibOwAfOtSNMAbTR5kzOK0PDzMcLH+ONMIBuSAV9/MLc5VeMCohTXVrPFM+RQHqhw0DScGyQ==",
+        "shasum": "1fec2e76845c9f5fc355e98672f873d08f358422",
+        "tarball": "https://registry.npmjs.org/1.8rk/-/1.8rk-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 321,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf96YKCRA9TVsSAnZWagAAvcIQAKR/9XA7ulLCUkQsJJQ1\n6eoHRbyDpK+C3U7MRFdB+810JaXRfyLlfY62G1k8+U3DRJULb5HVai0rqBj6\n6i6T+i0BWSQ47iC+y3ivwheAHRdDeNbq7XKu3VLxYl2o7HzU1PjS90NVPOpp\nZMu4OlS1X58Vfe3dTbN3g3QB6plKANR9VKe2xTxr8GufF89iSAEJGhefBNUN\nwtYMGwOaYQJk/GqTW6tR88ZWzdp3bT/nMTk5cySYRioBPsXMM2kFETcmU5Hb\n89goENiqb6h4EmDJvkgjvLQb36DPtumUjYLwh9x0sPNFFcuPpPnl+wdrzqeB\nB0egiiLnCKj2PYflsXonbjDdR6JCEcAL+N+Z/sQfbfZwXw11uHpbjVm1BpIE\neQi9h2AtBkElk4+KbrSuNJ1Bd5eu5ch9/MfGLRY1OdeLFfv9qSm3knISSLhu\no1ArvSCz7qFgMeWz0fbtQ/v9w7YCcTFzwGOdgtR47hXHSXIj/szHqYMDlUr8\nmZ8r6lCKc/u3c6RRW5uATXFGkIEHh+A1oOsbWr67RDAlBjynbwnJXmhJXwbd\nGcULrZnLqk5o4KMjEM90468JSi9Cl6IMXP9xrXvMkbdTbI1eIGz+/+W7Pzyc\ng56pBaggZdr3ljTsH2ZWPbr/SzU4HSdFuF6xJf+HsiQUUAuI3jDBW0/C+NKQ\n1ZXw\r\n=BxV5\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDTKAuZtVXDj+PjvhomJ1x63xMC2oFYXrWXNjQuRzIP6AiEA7wq6cJUVpvBk5nrzApkv9sIHJ9LXUAaHO89NNuZRPac="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "wangyunfei999",
+        "email": "1229327795@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "wangyunfei999",
+            "email": "1229327795@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1.8rk_1.0.0_1610065418417_0.2749101982214919"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,39 @@
+{
+    "name": "11-25",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "11-25@1.0.0",
+    "_npmVersion": "5.5.1",
+    "_nodeVersion": "8.9.0",
+    "_npmUser": {
+        "name": "noting",
+        "email": "1439389872@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-UKzi/Z5Q0T3W4HmMzS6gJkxNKBai0s3q8YdRJUc75avbgtuLFxreyCNzBC5TeLP4Mga0MnKvGZ56nKMQvap5Lg==",
+        "shasum": "b4e8c814999046e53e9e6d189c5ac7d81386e47a",
+        "tarball": "https://registry.npmjs.org/11-25/-/11-25-1.0.0.tgz",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDUwQRBvWlHJEaJPMX+O0pIjdU89/PSSjO7ra8adTookwIgJvSSRgDIQgyA9DXR4KtCRyjKwkp1HKq9EXW9bDl8Dr0="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "noting",
+            "email": "1439389872@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11-25-1.0.0.tgz_1511584283118_0.05815514549612999"
+    }
+}

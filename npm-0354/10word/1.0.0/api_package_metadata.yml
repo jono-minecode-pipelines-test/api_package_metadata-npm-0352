@@ -1,0 +1,46 @@
+{
+    "name": "10word",
+    "version": "1.0.0",
+    "description": "addition",
+    "main": "index.js",
+    "scripts": {
+        "test": "node index.js",
+        "start": "node index.js"
+    },
+    "author": {
+        "name": "sukki"
+    },
+    "license": "ISC",
+    "_id": "10word@1.0.0",
+    "_nodeVersion": "20.1.0",
+    "_npmVersion": "9.6.4",
+    "dist": {
+        "integrity": "sha512-07+xQ1rGM9kIFcN6BsLBGIW1X+LjycXwbn6uoEvUA/Aw/9Ilq3nnVgaSVAnVHwsxru02gybB5eKfK/J85XaTXw==",
+        "shasum": "ccef7f532033fdea702f2cf09aa2997a971988ff",
+        "tarball": "https://registry.npmjs.org/10word/-/10word-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 338,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICojR/8TPmJq0gKFP03zIOwbn1LnRxhFAY6ytk1g3l6fAiEA2fhLJRzgO2FWejqtBa0IDRAXz4+unKEegVlfNVcAp0I="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "suganesh",
+        "email": "suganeshsukki003@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "suganesh",
+            "email": "suganeshsukki003@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/10word_1.0.0_1736080150378_0.9254146297231649"
+    },
+    "_hasShrinkwrap": false
+}

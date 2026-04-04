@@ -1,0 +1,71 @@
+{
+    "name": "101",
+    "version": "0.14.0",
+    "description": "common javascript utils that can be required selectively that assume es5+",
+    "main": "index.js",
+    "scripts": {
+        "test": "lab -c -t 100 test",
+        "test-watch": "nodemon --exec lab -c test"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/tjmehta/101"
+    },
+    "keywords": [
+        "utils",
+        "js",
+        "helpers",
+        "functional",
+        "pick",
+        "pluck",
+        "map",
+        "array",
+        "object",
+        "string"
+    ],
+    "author": {
+        "name": "Tejesh Mehta"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/tjmehta/101/issues"
+    },
+    "homepage": "https://github.com/tjmehta/101",
+    "devDependencies": {
+        "coveralls": "^2.11.2",
+        "lab": "^4.6.2"
+    },
+    "dependencies": {
+        "clone": "^0.1.18",
+        "deep-eql": "^0.1.3",
+        "keypather": "^1.8.1"
+    },
+    "gitHead": "e80bc24af99faed25215d23eb9566562a4bbe123",
+    "_id": "101@0.14.0",
+    "_shasum": "de53c07fb2cea02d432ac3f7806e8cfbb012cba1",
+    "_from": ".",
+    "_npmVersion": "2.1.18",
+    "_nodeVersion": "0.10.28",
+    "_npmUser": {
+        "name": "tjmehta",
+        "email": "tejesh.mehta@gmail.com"
+    },
+    "maintainers": [
+        {
+            "name": "tjmehta",
+            "email": "tj_mehta@hotmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "de53c07fb2cea02d432ac3f7806e8cfbb012cba1",
+        "tarball": "https://registry.npmjs.org/101/-/101-0.14.0.tgz",
+        "integrity": "sha512-pYBwmzV7NaBI+ZPjSlXXLeEWpq/BLWY/XCjip1ZqX1jgijiI9J9h0bGhwiXMmqGxfsHZi3Jo4Q2fKhQKNcR3mg==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCuAocFIu7/1a/4IjV3KSYDPlhOJ3yxxz6riwoGnxOOpQIgVkw5hO1AOBjoIhMRR/dfTE7ivbWBfZXp8VEZBqauIbM="
+            }
+        ]
+    },
+    "directories": {}
+}

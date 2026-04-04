@@ -1,0 +1,55 @@
+{
+    "name": "1405-utils",
+    "version": "1.0.0",
+    "description": "Utils",
+    "main": "lib/app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/prashanthbyrapu/1405-utils.git"
+    },
+    "keywords": [
+        "utils"
+    ],
+    "author": {
+        "name": "Prashanth"
+    },
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/prashanthbyrapu/1405-utils/issues"
+    },
+    "homepage": "https://github.com/prashanthbyrapu/1405-utils#readme",
+    "gitHead": "d6d3a2ca33f315ade2f68b75d28f3c216e2042f1",
+    "_id": "1405-utils@1.0.0",
+    "_shasum": "d9aa41fe9c864f198f1c8adac215a3a359a91f8f",
+    "_from": ".",
+    "_npmVersion": "3.8.3",
+    "_nodeVersion": "5.10.1",
+    "_npmUser": {
+        "name": "pbyrapu",
+        "email": "prashanth.byrapu@gmail.com"
+    },
+    "dist": {
+        "shasum": "d9aa41fe9c864f198f1c8adac215a3a359a91f8f",
+        "tarball": "https://registry.npmjs.org/1405-utils/-/1405-utils-1.0.0.tgz",
+        "integrity": "sha512-4nGykzBpvty7tL9vaa+HuBhicFHCkcl5Wad0Z6DJDcK1tAexZgbZg2ZjEWrkK4+7b1mL0bogdmpo/PLoBP5OLw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHKd2fVF/Y7C6xvXNkJIX6PIphVgWq0aUB4vF2xVMJWTAiBZiXGdgt7ZP0+Mai52k0/qt0qNMJZba3GyB8YRsB0VqA=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "pbyrapu",
+            "email": "prashanth.byrapu@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-12-west.internal.npmjs.com",
+        "tmp": "tmp/1405-utils-1.0.0.tgz_1475930001194_0.7722557354718447"
+    }
+}

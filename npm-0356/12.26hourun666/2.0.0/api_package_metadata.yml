@@ -1,0 +1,43 @@
+{
+    "name": "12.26hourun666",
+    "version": "2.0.0",
+    "description": "",
+    "main": "main.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "devDepend": {
+        "sort": "*",
+        "unique": "*"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "12.26hourun666@2.0.0",
+    "_npmVersion": "5.5.1",
+    "_nodeVersion": "8.9.0",
+    "_npmUser": {
+        "name": "hourun",
+        "email": "648431338@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-WSeIT5H0m3PvJuwsGMfdDFL+MxlX0tUXBnUhghu3DaoO9ejrhUFVJ5L+TCjW3VobZXeVbof289izWdofPta/aQ==",
+        "shasum": "896bb165731b78a729795466800e1b5693d98dab",
+        "tarball": "https://registry.npmjs.org/12.26hourun666/-/12.26hourun666-2.0.0.tgz",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD8VKMCl79kLdME2NdwYzpoTYbdvEj2UO3viabf8+XeQAIgCaVXfMLDImPwhgqOMwaGEWwfY9B5Qna3TWb8lAiHKXg="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "hourun",
+            "email": "648431338@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12.26hourun666-2.0.0.tgz_1514292453426_0.8898327741771936"
+    }
+}

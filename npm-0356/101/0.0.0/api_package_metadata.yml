@@ -1,0 +1,52 @@
+{
+    "name": "101",
+    "version": "0.0.0",
+    "description": "common utils that can be required selectively",
+    "main": "index.js",
+    "scripts": {
+        "test": "mocha"
+    },
+    "keywords": [
+        "utils",
+        "array",
+        "object",
+        "string",
+        "exists",
+        "map",
+        "pluck",
+        "pick",
+        "difference",
+        "find",
+        "util",
+        "helpers"
+    ],
+    "author": {
+        "name": "Tejesh Mehta"
+    },
+    "license": "MIT",
+    "_id": "101@0.0.0",
+    "dist": {
+        "shasum": "467f8dbe6bb852961f9623450d457cc4c0325d81",
+        "tarball": "https://registry.npmjs.org/101/-/101-0.0.0.tgz",
+        "integrity": "sha512-7+8hpGUmeeGFlTlLBWyb40iHK4+eOV1XUtvOPQLTm4uGQVJrxoI1TmZepjLUpF8cURb4fOYLOGACo2FXKrsSYg==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDgGcBwWL8feF2xHX+j0gl0Evxd0nIhFka7F8wlAS2DrwIhAKDq2T1N3XKJKCvqyt3bwDYYztJcjnBx3sc7rLxNZVm5"
+            }
+        ]
+    },
+    "_from": ".",
+    "_npmVersion": "1.3.22",
+    "_npmUser": {
+        "name": "tjmehta",
+        "email": "tj_mehta@hotmail.com"
+    },
+    "maintainers": [
+        {
+            "name": "tjmehta",
+            "email": "tj_mehta@hotmail.com"
+        }
+    ],
+    "directories": {}
+}

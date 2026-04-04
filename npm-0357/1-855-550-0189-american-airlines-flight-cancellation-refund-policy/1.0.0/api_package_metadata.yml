@@ -1,0 +1,74 @@
+{
+    "customField": "Example custom field",
+    "otherCustomField": "This example field is really cool",
+    "name": "1-855-550-0189-american-airlines-flight-cancellation-refund-policy",
+    "version": "1.0.0",
+    "description": "For American Airlines flight ticket cancellation and refund related issue, call +1-855-550-0189",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "Can",
+        "you",
+        "cancel",
+        "an",
+        "American",
+        "flight",
+        "and",
+        "get",
+        "money",
+        "back?",
+        "How",
+        "much",
+        "does",
+        "American",
+        "Airlines",
+        "charge",
+        "to",
+        "cancel",
+        "a",
+        "flight?",
+        "american",
+        "airline",
+        "flight",
+        "date",
+        "change"
+    ],
+    "author": {
+        "name": "moliviaholt005"
+    },
+    "license": "ISC",
+    "_id": "1-855-550-0189-american-airlines-flight-cancellation-refund-policy@1.0.0",
+    "_nodeVersion": "20.15.1",
+    "_npmVersion": "10.7.0",
+    "dist": {
+        "integrity": "sha512-md7ezRpBDc4CxNFBgb6fNqUDDfptzAdflnFuOcROPKKwtt8SBQuZ/SS1iXm22Y6wbU+qyuu0x1KO49xR05p6dg==",
+        "shasum": "186c70e7405bda88ca78d1ab3796a42bd0f1026c",
+        "tarball": "https://registry.npmjs.org/1-855-550-0189-american-airlines-flight-cancellation-refund-policy/-/1-855-550-0189-american-airlines-flight-cancellation-refund-policy-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 908,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFKjC1Y4Roz25JkSm27vfWgDWeD/ePzz6i43nPRlXcr2AiEAixq0Ou7MfQ58OFxKaH1YEKwhfF7OieKJM7NDX3+XToo="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "moliviaholt005",
+        "email": "moliviaholt005@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "moliviaholt005",
+            "email": "moliviaholt005@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-855-550-0189-american-airlines-flight-cancellation-refund-policy_1.0.0_1720708123228_0.1995604765737189"
+    },
+    "_hasShrinkwrap": false
+}

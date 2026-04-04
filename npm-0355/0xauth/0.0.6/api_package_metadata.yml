@@ -1,0 +1,88 @@
+{
+    "name": "0xauth",
+    "version": "0.0.6",
+    "license": "MIT",
+    "main": "index.js",
+    "author": {
+        "name": "Francesco Sullo",
+        "email": "francesco@sullo.co"
+    },
+    "homepage": "https://0xauth.com",
+    "scripts": {
+        "lint": "eslint src/**",
+        "test": "mocha 'test/server/**/*-spec.js'",
+        "coverage": "nyc --reporter=html --reporter=text mocha 'test/server/**/*-spec.js'",
+        "babel": "babel --presets es2015 src/client/index.js -o dist/0xauth.js",
+        "webpack": "webpack --mode production"
+    },
+    "dependencies": {
+        "crypto-js": "^3.1.9-1",
+        "eth-sig-util": "^2.1.2",
+        "husky": "^2.2.0",
+        "tronweb": "^2.6.1",
+        "web3": "^1.0.0-beta.54",
+        "webpack-cli": "^3.3.2"
+    },
+    "devDependencies": {
+        "@babel/core": "^7.4.5",
+        "@babel/plugin-proposal-class-properties": "^7.4.4",
+        "@babel/preset-env": "^7.0.0",
+        "babel-loader": "^8.0.6",
+        "eslint": "^5.15.1",
+        "eslint-plugin-node": "^8.0.1",
+        "lodash": "^4.17.11",
+        "mocha": "^5.1.1",
+        "nyc": "^14.1.0",
+        "webpack": "^4.32.2"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/0xAuth/0xauth-js.git"
+    },
+    "engines": {
+        "node": ">=8.10.0"
+    },
+    "husky": {
+        "hooks": {
+            "pre-commit": "node ./scripts/pre-commit.js"
+        }
+    },
+    "gitHead": "9d14fe756d081374237571ead5067db4f7dca1bb",
+    "description": "A javascript library for the 0xAuth protocol",
+    "bugs": {
+        "url": "https://github.com/0xAuth/0xauth-js/issues"
+    },
+    "_id": "0xauth@0.0.6",
+    "_nodeVersion": "12.3.1",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-tTtrAbFJ5biTyyPEE+/lfP99KGxrW7HM+Jnp3aEL+ONOMrEpdRxge+b7h/Vggrxlup80utL9oEhAu5xQYck5Pw==",
+        "shasum": "24ebf807519744838725c7c0936ff27aa311c8d9",
+        "tarball": "https://registry.npmjs.org/0xauth/-/0xauth-0.0.6.tgz",
+        "fileCount": 30,
+        "unpackedSize": 81571,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdBpfoCRA9TVsSAnZWagAAZr8QAKB/qJucQw2svTicxFxl\nzRhRqGQYroQ9ike8Ji1TEwHhiN1X1OQ1rnSp7O15w/mVxyI9cD3m4mYC6eMP\nA1FG/umLFat30dX5A4BrfO3RHH0f6ST39XTwQPfAR+mYkkofUieN3cqi1Aux\nJCZpPmlzjXRy5WKGyI21vm0Unya40PCjZleYbxD+yaWRurL6caZ46E3vcr/F\n2mR7+Gdy6LY3H2tspi0dZGYGmTlr+3BH3MkZp1Pd6Ps29oHM/mPkQ/zBB7IR\ne6o4CnqQOVxG5BQW/wZ8+KaiQxP6PdJALBuwYtJh4g6B4GkMGBlD3cfhvlst\neqict/qgQMUwLBEaTbVsaTEyOsJWpGamkK4JSo4VP3qUCM2PNZLETFKXVCgU\nqRmpYD2E82CRkKMCE/i3GZ5/OF9nDFw9MX8KvSW6TWgZU/wgH5DIWCVpEMeb\n7flgl6vaQAadNk4ADEQ6k+ySBWl+oJ+blYsOISN3s7J9x/nBWdhmrcOXqH+M\nel7YalMXCcz1Lfn8avmVphY+eAJXtdXzR57bXt2HFOAy5G851uZQ32s+5MjY\nwN0XScZOSxYhTSDv7YXoN1tC4gTGvufi+fsHjBESFy1DrEfcL/bEpOVPbidW\n+3SvQq1W76R6zcNd921ZfnYVj9jFtVq5NRy/G6v4y6Zat8BLy6tneu/GWDdI\ncRX8\r\n=fvtf\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIB3Td6z4QtQ3dixzFuqT9Zbr3CwT2CYsFQNA+bmXprkzAiAp4DaO4+srJ6G+U7NSs0WAZhZJmsgRUHwodDMEMzQ76Q=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "sullof",
+            "email": "francesco@sullo.co"
+        }
+    ],
+    "_npmUser": {
+        "name": "sullof",
+        "email": "francesco@sullo.co"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xauth_0.0.6_1560713191620_0.42558021872690954"
+    },
+    "_hasShrinkwrap": false
+}

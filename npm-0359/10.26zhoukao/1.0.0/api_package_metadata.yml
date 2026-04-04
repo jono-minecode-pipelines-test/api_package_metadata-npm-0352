@@ -1,0 +1,44 @@
+{
+    "name": "10.26zhoukao",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "10.26zhoukao@1.0.0",
+    "_nodeVersion": "14.13.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-xOi+jFbRGX1Od35MHsnSuUyteNkX8lMSiVr1xhSAxPYuPjUAhdHOUfI7RvgrSXN5eABwH2y8ELfl59nRgmoPIQ==",
+        "shasum": "17c1211fea39d0939cd796efe5025fcc5e20df69",
+        "tarball": "https://registry.npmjs.org/10.26zhoukao/-/10.26zhoukao-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 879,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJflh40CRA9TVsSAnZWagAAcWYP/0qn5pgQa4tNe78b5Ql2\ne8HQDa2zRhOqgjxfmcEFJanBL1bzgyBjM5rEteXRmb1rFiM3K/CbzHdDpHC1\nsIdTpwSIAcy33ruPE2U2Dru0RGcgxHB5YnIwRkgZ/jnh75hauIoXPSn0XuXm\nz4IXoBXZV51a4Y8NRId2oJk2LGEeYJCp/s4yRdPWtd4N/k4PsWXCwrW0FvBm\nsoZtjWRMwwLFYUPnJ0SeCaKYlxp0tKbeqRpe1HkagFo43Oyc+QJz52kkgr7V\nJThY6dqGlggpqtVaIwdsoOMRGd0c7u5r3ajtdjrq+UCvH7L5pR+5bG59F+Ry\nonrH5y3Bv4Jbu0oc3U/MdcsdWXqsmxZq/PPHkZ6MhbGgtaCFuPxX4uoa47Ec\nyw2DjhTilfLYzi344jHC+2ARloz+XPR6MdzEeg6kgYRyqPrT04heco6WvAZT\nmoDeKlLnkAq/46f3KSXoX7onnzmvsUyCY9klNbZkA08oAdh36fhXjfpieENY\nfcrJ6aKRg3YaEriw/OYB9q9g4BhkT44UreCPNf9TatOl3lFfSBTf4D7dU1xz\nWCRmSpMDhiCBPYwNkQk81adVLieT0khtcvtT6EU/hfcrbKPd3jJjoew7RNbK\nvnyqS0Ol22/6Ns4dRnCSe2X6zKHdBUHTJJgbEGzEcjq5raln528VQeHdo40E\ngCmD\r\n=WXhs\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCMLL2JMYCeZECQgoGn3RhSEyuBXBdbZKRgFT0ssvmhZQIhAM2g0B+NY2VsOLvDmgXS2LHzGliXOggJ1G6Vyq6Bicyu"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "qw0219",
+            "email": "2622936948@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "qw0219",
+        "email": "2622936948@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10.26zhoukao_1.0.0_1603673652390_0.09833800221243716"
+    },
+    "_hasShrinkwrap": false
+}

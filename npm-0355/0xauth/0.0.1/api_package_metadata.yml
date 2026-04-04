@@ -1,0 +1,70 @@
+{
+    "name": "0xauth",
+    "version": "0.0.1",
+    "license": "MIT",
+    "main": "index.js",
+    "author": {
+        "name": "Francesco Sullo",
+        "email": "francesco@sullo.co"
+    },
+    "homepage": "https://0xauth.com",
+    "scripts": {
+        "test": "mocha --recursive test/*",
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "cheerio": "^1.0.0-rc.2",
+        "eth-sig-util": "^1.4.2",
+        "ethereum-ens": "^0.7.4",
+        "superagent": "^3.5.2",
+        "tronweb": "^2.5.0"
+    },
+    "devDependencies": {
+        "lodash": "^4.17.11",
+        "mocha": "^5.1.1",
+        "web3": "^0.20.6"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/0xAuth/0xauth-js.git"
+    },
+    "gitHead": "f10969a72ce67f957f5168ea17e92d7c16cf1337",
+    "description": "A javascript library for the 0xAuth protocol",
+    "bugs": {
+        "url": "https://github.com/0xAuth/0xauth-js/issues"
+    },
+    "_id": "0xauth@0.0.1",
+    "_nodeVersion": "10.15.3",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-DtyiwQmlA/XreAmDLnIzUMvEvOdeonElIM8vncIQrhO8UtGsGajDcGWHnRB9sXJEKIrQhAKYUeTaE+BIJVXcNw==",
+        "shasum": "f19f36b16ac273da35ceaacf95df65ef726c40b5",
+        "tarball": "https://registry.npmjs.org/0xauth/-/0xauth-0.0.1.tgz",
+        "fileCount": 13,
+        "unpackedSize": 33956,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJczOSRCRA9TVsSAnZWagAAW9kP/1q6mIGdjOyN8NJuxeFU\n0FIxU+nVmiiAfJD3f+5M46JjRrc0X930yTjS26jpTYYy4n1IdVnRuJJZU9Jw\nlmXkWXylzcrVKD57jpqFEQ/5HBWcI0iE24c2p/vIS4qllC5gbfJxMnrS8Ruj\nlPwy5INc1E1+dcLYKauw8M+knQ9n/FurvRzhcMPCSefvooFLr4/kiRhABLGI\n62YigC2w7ZrNxj3ygdwwyRNM/ES3CPewCUd2ctVUdwYNmenEp9UAakTH6muK\nmrYxm/sbkgvhD6VdK3q5HFEgpOk6R1kacMurqEmRDTy7+1VE2iHz2ZJcQk7S\nJHnjnQcHSxYYI+e9ZA5VfMI1uz2oG3fnEImIQzrAYfHLjvVpNWhpP/vSBWUk\n0nrM3bteH/rU8N4pTQ68IeCS8KonTODcm8Ch6ppdWQ0iRfHHKZEt4xHHjbft\nJPVDsw6Da+qLzLtuo7+qwJOEOn8F+8HK4jylyyCTrfSsB3p/87KgE/jm3esy\nFZd8xro7e/PXHq1ZDeFjDT4XeKGZxdAzsHrDEqgWby6+iPW1IEyPvG9YYcly\nG+5cMOlssCHGzVFO5kgAGVcbC6BPc4Ot49ONoKHQ+JWdaYOtspjXJQw+k+3a\nbjlLAxb9WwCe3ctVGNXpejZoQhZkMQNCr5GS0P6kJSgq9d3zVsXjU6YBWpuN\nI4FH\r\n=HcaT\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBsXrYLF7RKtRsDcm+MpucfiaKO+AmD+I96nvu8WKo6zAiAGZcHfGV7bYpXgG/XTMWbmal0nvU23BKJEWkcY600RVQ=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "sullof",
+            "email": "francesco@sullo.co"
+        }
+    ],
+    "_npmUser": {
+        "name": "sullof",
+        "email": "francesco@sullo.co"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xauth_0.0.1_1556931728524_0.17914750427514914"
+    },
+    "_hasShrinkwrap": false,
+    "deprecated": "Preparatory versions"
+}

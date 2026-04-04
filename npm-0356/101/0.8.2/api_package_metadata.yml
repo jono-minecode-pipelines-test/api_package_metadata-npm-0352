@@ -1,0 +1,72 @@
+{
+    "name": "101",
+    "version": "0.8.2",
+    "description": "common javascript utils that can be required selectively that assume es5+",
+    "main": "index.js",
+    "scripts": {
+        "test": "lab -c test",
+        "test-watch": "nodemon --exec lab -c test"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/tjmehta/101"
+    },
+    "keywords": [
+        "utils",
+        "js",
+        "helpers",
+        "functional",
+        "pick",
+        "pluck",
+        "map",
+        "array",
+        "object",
+        "string"
+    ],
+    "author": {
+        "name": "Tejesh Mehta"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/tjmehta/101/issues"
+    },
+    "homepage": "https://github.com/tjmehta/101",
+    "devDependencies": {
+        "coveralls": "^2.11.2",
+        "lab": "^4.6.2"
+    },
+    "dependencies": {
+        "clone": "^0.1.18",
+        "deep-eql": "^0.1.3",
+        "extend": "^1.3.0",
+        "keypather": "^1.8.1"
+    },
+    "gitHead": "1eb518be4d0c0c7507091febfb8e840295146021",
+    "_id": "101@0.8.2",
+    "_shasum": "4d7b5d98ddabf61cfa96d0e5102357d60147c516",
+    "_from": ".",
+    "_npmVersion": "2.1.11",
+    "_nodeVersion": "0.10.28",
+    "_npmUser": {
+        "name": "tjmehta",
+        "email": "tejesh.mehta@gmail.com"
+    },
+    "maintainers": [
+        {
+            "name": "tjmehta",
+            "email": "tj_mehta@hotmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "4d7b5d98ddabf61cfa96d0e5102357d60147c516",
+        "tarball": "https://registry.npmjs.org/101/-/101-0.8.2.tgz",
+        "integrity": "sha512-n0CzIZkTCIVtCa1aVgiob2e6QtNnA1soVTWTXaXwa9h5ZzZ3TfsjLHrvnQcWX7wsSlkPEo1lyA9Lyurr+Xeoog==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDxgjp1vHY2b3PHql7xbLzfQw404/rs70+nFfn2svvF/QIhAJXdVJ7Pt3WzXGNeuyh7u6ZNCrC9iIiUVPR6/xul6GKz"
+            }
+        ]
+    },
+    "directories": {}
+}

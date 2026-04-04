@@ -1,0 +1,58 @@
+{
+    "name": "10x-dev",
+    "version": "0.0.1",
+    "description": "speed up development with a command line tool to template files",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "template",
+        "fast",
+        "create-react-app",
+        "cli",
+        "bootstrap"
+    ],
+    "author": {
+        "name": "David Kamer"
+    },
+    "license": "MIT",
+    "devDependencies": {
+        "standard": "^12.0.1"
+    },
+    "gitHead": "800acf3d599123f9ec739df5bc16f8bc366f9e52",
+    "_id": "10x-dev@0.0.1",
+    "_nodeVersion": "11.14.0",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-Gbrt+FAcCmOkxTrG7DSPmqUBtxzSt6WCNykuluKsI+jWaJhVga+ym2UnJPOjP4tZ8ShPOibm2EgxNyMLS05wjA==",
+        "shasum": "b11dfc1674f7b13c272a51c32a9c073355b0a43e",
+        "tarball": "https://registry.npmjs.org/10x-dev/-/10x-dev-0.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1032,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJc24JjCRA9TVsSAnZWagAAif4P/A3aAfw1AjHOi1D1bYGk\nx/nIp8eDBW6WUvPXckJg5BB6VwrJ/0KulAGhUj33oEfydPWyXiyPp06ug6fN\n4CqjiLWEEvb2TGWfDyLXahE2zYIjPMMmLqaL+ynUddhQCw3rai6gMlRajrJT\nMbLjA9K6DcN7uo+ce/WwmjyY+E7Z5wqb/FGIEs0yVatEuQXciFpeN/3YN7ch\nnrLGeRXXsawfXVac/c+ra3geKghFi0/x1k9eiAJtNhW4KH+jjv3rdR7QopKe\nKA6VPb0HNlYVsTGYH93wjWO5QI9X6LcJ6TQ5lq/cel/IrKKPR2xPOXVV6fi4\nJIMge6c00waTvUr9BLzL0T1CJm7+Aaf4EDTZBooKFF4TY41COFbjydjAzNz/\n1XMitn4t9UFq401WffVsqhzp0zdSoQPxNWkkhXCanMrpR+ypXgSkJgi4STaL\nkFYd4qT1Vn19tt+x55G56V55xGm3JcaF8q931rZmfV8wcghzbsygubUMe0n3\nobEf6dHVleXi97cjMpZE4ZKoICaySudkUt6wHxhFhDGF1QpTBwcRqglU8oII\nTgElZnoO/YYXCTGam8jUGRvp9QzzmeCPuEgHqKFyf3H76AX1NJ7E1U+UuRif\nxrSZNFVkkHvgC8hahYOS8xd2FCbqXU+m101w1XypwY4t5i+9q8/VyD4R3qU6\niAm8\r\n=TL2x\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCiVyqFqLnULnTMeYmwYRJAMl4GqOOHi/k/aILIIkDU8AIhAK/VP6502KPIno1HWuyDmpwJZw2qT0GIFZk4B75+/ntv"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "dkamer",
+            "email": "david.kamer@uniwrighte.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "dkamer",
+        "email": "david.kamer@uniwrighte.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10x-dev_0.0.1_1557889635069_0.5431720408106078"
+    },
+    "_hasShrinkwrap": false
+}

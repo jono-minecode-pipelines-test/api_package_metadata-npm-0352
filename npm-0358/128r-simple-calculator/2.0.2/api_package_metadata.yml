@@ -1,0 +1,54 @@
+{
+    "name": "128r-simple-calculator",
+    "version": "2.0.2",
+    "description": "A simple calculator with Typescript, Node.js and Inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "128r-simple-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.18"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "128r-simple-calculator@2.0.2",
+    "_nodeVersion": "20.12.1",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-+3pd9ehNJF10kboIIKhNIidJbaeLaS3TFJdfIpCqL3onNgWWiHLS2DD6fO7UcfhmMYBQjFcjRy71VM8rSh123w==",
+        "shasum": "8f191a921c3687b00042c070c3534842256537ab",
+        "tarball": "https://registry.npmjs.org/128r-simple-calculator/-/128r-simple-calculator-2.0.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14748,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCkqzy8K1qYB6UjfAMXXku46cY/mU7hS+SHMvNbUQyNcwIhAMYr1SVbk5hvYWtyDt4k+Iisnwa5olCFK5jcu3F7g/iB"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "iqra_ehsan",
+        "email": "iqraehsan926@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "iqra_ehsan",
+            "email": "iqraehsan926@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/128r-simple-calculator_2.0.2_1713299107074_0.3389812636873266"
+    },
+    "_hasShrinkwrap": false
+}

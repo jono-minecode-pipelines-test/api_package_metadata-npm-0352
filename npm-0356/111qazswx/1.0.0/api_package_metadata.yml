@@ -1,0 +1,45 @@
+{
+    "name": "111qazswx",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "111qazswx@1.0.0",
+    "_nodeVersion": "12.19.0",
+    "_npmVersion": "6.14.8",
+    "_npmUser": {
+        "name": "guangyingya",
+        "email": "1337037387@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-tNzx6PFghj6DEWBw+nz5m/j2jYCiF6LtBm4wjaFMCwMXCYQMxjy4/E8+HboBYJ1x93kiOQWWvKS14fblRVIqBw==",
+        "shasum": "8b2d2f2ce92cff197abf9c987eb2326e64e198fc",
+        "tarball": "https://registry.npmjs.org/111qazswx/-/111qazswx-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 555,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgp1TCCRA9TVsSAnZWagAAk2AP/17L9v7lQCYftJ8B69fE\nm2Eu77FY6XuAa+dvw6n5Y9NGvJGdY8DIPPbyu99XW4ulOB2K91c6gkAbDY8g\nFjkR20Re4+RIMwuiaGpVmZXhkBguiaEeI3/LDxHKavRv5+/KOtgmKBPlaKlN\n12Tyks1awvfltmSWwCrVwQyPPXAyPGDvnjF7nZaowLuOJyZKeUzvgLV7JwFD\nbMiuiYE7SuhVj/F/0anU/Ox5TRj53EeaQxMyck9rE+eFHqb/OVsIjeUVnrX2\nxDIlNebU+ZEhKFCASpAVhXV65uSBOeUQjYuZt2ekepoCcvHuiIMPkRizmYp8\n9kXHWRKWOUORQwfjmYYY0dafpRhZvzBsmh8zPSlvYutKH95lrFfSxv5TwdUe\nEdeYKZz3CUaGosfEPhJHayRc53smbREZN2W8AiKhXmoa9ILeOyYPCacNJjji\ndpPaQyTwQSSAQJtWGZECxWDwyYsesnlyM0tTwEYpfgxan2epvxj7d1nLENYh\nFk8d6xkUy0Vl8BrimTgrGh0+QQjf/Ja+vWWwxiD/5c2oW5+BcEI2ToqX9nF9\n3aaL/5TX26QdMzwski3TmS9lp90TrV6LZqoelC+avpLtRYCcRMowK2qF6zAL\nvG+fovHFYB7mpQ+D5mxHBRqAvSlvVJ1iaMAXAOfU0MlRSTmUHpEj306eLaE5\n6ja2\r\n=xQYz\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGz+w6250leUDdq3RDEup0vCdn0v+J5u9yM7T4n/SnNGAiEAqhkn28KLXirdM2u9Bxukx/UoMVwim9UfUXou79BAU/A="
+            }
+        ]
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "guangyingya",
+            "email": "1337037387@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/111qazswx_1.0.0_1621578945866_0.5411582958728616"
+    },
+    "_hasShrinkwrap": false
+}

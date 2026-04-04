@@ -1,0 +1,71 @@
+{
+    "name": "101",
+    "version": "1.2.0",
+    "description": "common javascript utils that can be required selectively that assume es5+",
+    "main": "index.js",
+    "scripts": {
+        "test": "lab -c -t 100 -a code",
+        "test-watch": "nodemon --exec lab -c"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/tjmehta/101"
+    },
+    "keywords": [
+        "utils",
+        "js",
+        "helpers",
+        "functional",
+        "pick",
+        "pluck",
+        "map",
+        "array",
+        "object",
+        "string"
+    ],
+    "author": {
+        "name": "Tejesh Mehta"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/tjmehta/101/issues"
+    },
+    "homepage": "https://github.com/tjmehta/101",
+    "devDependencies": {
+        "code": "^1.4.0",
+        "lab": "^5.9.0",
+        "sinon": "^1.17.1"
+    },
+    "dependencies": {
+        "clone": "^0.1.18",
+        "deep-eql": "^0.1.3",
+        "keypather": "^1.10.1"
+    },
+    "gitHead": "473fc508188923b36cce2c012ce599c4cadc6551",
+    "_id": "101@1.2.0",
+    "_shasum": "545eebe17cdc52cc30ab16be29aacc7e68bfe89c",
+    "_from": ".",
+    "_npmVersion": "1.4.28",
+    "_npmUser": {
+        "name": "tjmehta",
+        "email": "tejesh.mehta@gmail.com"
+    },
+    "maintainers": [
+        {
+            "name": "tjmehta",
+            "email": "tj_mehta@hotmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "545eebe17cdc52cc30ab16be29aacc7e68bfe89c",
+        "tarball": "https://registry.npmjs.org/101/-/101-1.2.0.tgz",
+        "integrity": "sha512-sCv7CZs8YgCRnfAZEL5+5Boaf+6R2fy6KRJqJOYD4iGm66xfvDnVtPeA1iIPit4jVZKHrT/pjPkhffa+UQ/3Ww==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCCqWdlgvOpAuuFOpZjILY3n7Ix/S0KApUc03ZBHAV87gIhAJ6JXo1aqY2foumSKROlFFEVg8VGsoZ3yQPR/nvSNNOJ"
+            }
+        ]
+    },
+    "directories": {}
+}

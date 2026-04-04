@@ -1,0 +1,69 @@
+{
+    "name": "101",
+    "version": "0.5.0",
+    "description": "common javascript utils that can be required selectively that assume es5+",
+    "main": "index.js",
+    "scripts": {
+        "test": "lab -c test",
+        "test-watch": "nodemon --exec lab -c test"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/tjmehta/101"
+    },
+    "keywords": [
+        "utils",
+        "js",
+        "helpers",
+        "functional",
+        "pick",
+        "pluck",
+        "map",
+        "array",
+        "object",
+        "string"
+    ],
+    "author": {
+        "name": "Tejesh Mehta"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/tjmehta/101/issues"
+    },
+    "homepage": "https://github.com/tjmehta/101",
+    "devDependencies": {
+        "lab": "~3.0.1",
+        "clone": "~0.1.15"
+    },
+    "dependencies": {
+        "deep-eql": "^0.1.3",
+        "keypather": "^1.6.0",
+        "lab": "~3.1.1"
+    },
+    "_id": "101@0.5.0",
+    "_shasum": "3c5dab4ffc3286820cb4eefac807d331af6feea6",
+    "_from": ".",
+    "_npmVersion": "1.3.21",
+    "_npmUser": {
+        "name": "tjmehta",
+        "email": "tejesh.mehta@gmail.com"
+    },
+    "maintainers": [
+        {
+            "name": "tjmehta",
+            "email": "tj_mehta@hotmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "3c5dab4ffc3286820cb4eefac807d331af6feea6",
+        "tarball": "https://registry.npmjs.org/101/-/101-0.5.0.tgz",
+        "integrity": "sha512-enssX9NgHLBxb65GDUl7amOPc89ujHMw1hwpDdzyJSrcS9B4RTofwo4erKnYyeKDXtr8LbkpZqzUA8MRKEj2rA==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDMf7r1OmHH5NC0iLWIGl6nKyZeEJO4lfKTyBwh5uoBSgIgFl0UBR56YgV9bEsW9Hf5tfMr3EX1jy+8nb11st6CzPM="
+            }
+        ]
+    },
+    "directories": {}
+}
