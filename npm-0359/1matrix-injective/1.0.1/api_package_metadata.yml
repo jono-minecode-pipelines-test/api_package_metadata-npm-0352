@@ -1,0 +1,69 @@
+{
+    "name": "1matrix-injective",
+    "version": "1.0.1",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1matrix-injective@1.0.1",
+    "maintainers": [
+        {
+            "name": "thanglesotatek",
+            "email": "thang.le@sotatek.com"
+        }
+    ],
+    "dist": {
+        "shasum": "4512bb48eef7902d39a15df2855ece4d38abbacd",
+        "tarball": "https://registry.npmjs.org/1matrix-injective/-/1matrix-injective-1.0.1.tgz",
+        "fileCount": 43,
+        "integrity": "sha512-sipgLX2rTUNGrAeflddUTbpyhV5Q6h0czMh3HTkcpngwix0HcqfoZ4lxbdh9PDVKSshY3r7Qeg8gjpw+WC5uRw==",
+        "signatures": [
+            {
+                "sig": "MEQCIG/9Pm6W+6pApTvyNhJCbq8/1YGpLpMijh21FAUnZeyKAiBvn/A0Nx3E3bs/LEkCmjaWT8RduWHKf/RL2mhQCAXEig==",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 38135
+    },
+    "main": "build/index.js",
+    "types": "build/index.d.ts",
+    "module": "build/esm/index.js",
+    "gitHead": "14346a1cd6dfc629fe6aec415de861434c812e98",
+    "scripts": {
+        "test": "jest",
+        "build": "yarn clean; tsc; tsc -p tsconfig.esm.json",
+        "clean": "rimraf build"
+    },
+    "_npmUser": {
+        "name": "thanglesotatek",
+        "email": "thang.le@sotatek.com"
+    },
+    "_npmVersion": "11.3.0",
+    "description": "",
+    "directories": {},
+    "_nodeVersion": "22.14.0",
+    "dependencies": {
+        "decimal.js": "^10.4.3",
+        "1matrix-auth": "^1.0.1",
+        "1matrix-types": "^1.0.1",
+        "1matrix-utils": "^1.0.1",
+        "@noble/hashes": "^1.3.1",
+        "1matrix-cosmos": "^1.0.2",
+        "1matrix-ethereum": "^1.0.1",
+        "1matrix-cosmos-types": "^1.0.6",
+        "@ethersproject/transactions": "^5.7.0"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "jest": "^29.7.0",
+        "rimraf": "^6.0.1",
+        "ts-jest": "^29.3.2",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.8.3",
+        "@types/jest": "^29.5.14",
+        "@types/node": "^22.15.16"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1matrix-injective_1.0.1_1748770899226_0.4625922777365452",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

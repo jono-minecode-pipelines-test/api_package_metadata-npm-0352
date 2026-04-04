@@ -1,0 +1,45 @@
+{
+    "name": "1rc5dd",
+    "version": "3.1.1",
+    "description": "1rc5dd",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "williambrown163f"
+    },
+    "license": "ISC",
+    "_id": "1rc5dd@3.1.1",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-oncJrNxQBoHvUMb5M0bU91NkidivjJOGTw66px/bfvljczz11kxya9Y+8xI5EkJAbQfQnJL6CjCg/f4TNuVwaA==",
+        "shasum": "445b5ac80e3b18188ceb6d908be4dafa551f5e3e",
+        "tarball": "https://registry.npmjs.org/1rc5dd/-/1rc5dd-3.1.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 817,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCXF8ztU9Y5oAKcWQOTy6HA3lauAcJeZWjowMERrALANgIgEq5j0M8fMAuLdLHkBJc5+ZzoHHZ0aocxWSADEvnoYu4="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "williambrown163f",
+        "email": "williambrown163f@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "williambrown163f",
+            "email": "williambrown163f@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1rc5dd_3.1.1_1683455266643_0.548196168927126"
+    },
+    "_hasShrinkwrap": false
+}

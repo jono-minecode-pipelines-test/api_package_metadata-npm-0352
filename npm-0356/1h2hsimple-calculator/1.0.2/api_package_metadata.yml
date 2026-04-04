@@ -1,0 +1,54 @@
+{
+    "name": "1h2hsimple-calculator",
+    "version": "1.0.2",
+    "description": "A Simple calculator with typescript, Node.js and inquirer",
+    "main": "index.js",
+    "type": "module",
+    "types": "inquirer",
+    "bin": {
+        "1h2hsimple-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "1h2hsimple-calculator@1.0.2",
+    "_nodeVersion": "21.6.2",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-7W+aXGF49EG7VWWMqB/w/vAA9G7eJe1Oz9brOF7TIlFp3zPEZ1MuzhGn0zMfpjNlF1avrwEebG9s9fxgyszQSg==",
+        "shasum": "9e08e0dfd795cbac1b65374eff91153989632bed",
+        "tarball": "https://registry.npmjs.org/1h2hsimple-calculator/-/1h2hsimple-calculator-1.0.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14785,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQC29PoGGCLswMX0f52O1L98rHSJYn18GhImJkYy6Eph+AIgbtlxlLRoIb4k2Zfet927x9VvLJPjblPsEkeXZBcYc8s="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "hira149",
+        "email": "haimishaikh149@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hira149",
+            "email": "haimishaikh149@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1h2hsimple-calculator_1.0.2_1711739246701_0.26120509788403834"
+    },
+    "_hasShrinkwrap": false
+}

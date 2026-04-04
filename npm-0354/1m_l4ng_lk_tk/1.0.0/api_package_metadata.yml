@@ -1,0 +1,52 @@
+{
+    "name": "1m_l4ng_lk_tk",
+    "version": "1.0.0",
+    "description": "M\u1ed9t th\u01b0 vi\u1ec7n gi\u00fap b\u1ea1n t\u00ednh t\u1ed5ng c\u1ee7a 2 s\u1ed1 b\u1ea5t k\u1ef3",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "mcp_02"
+    ],
+    "author": {
+        "name": "mcp_02"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "mcp_02": "^1.0.1"
+    },
+    "_id": "1m_l4ng_lk_tk@1.0.0",
+    "gitHead": "1de229535e4083795557fe47ce13ba9baff7ee8b",
+    "_nodeVersion": "21.6.2",
+    "_npmVersion": "10.8.1",
+    "dist": {
+        "integrity": "sha512-7DE/DnOhWueKe+x4z5LfI1V6FT0IdVRFsAkvewkLqAS1nSzgY0WG/UMMaYP3uEzFA4BJtLwE48gupvhJuDWntQ==",
+        "shasum": "88d6fea40a2fd51160aff62d3af81b370a3ca33b",
+        "tarball": "https://registry.npmjs.org/1m_l4ng_lk_tk/-/1m_l4ng_lk_tk-1.0.0.tgz",
+        "fileCount": 44,
+        "unpackedSize": 360478,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDTpZhqwaoKPH185L27Dra1aAINcDX2xyEIoD9hzvTpcgIgPopuXvYFvXbSGLdeQ5IEwvqaU8GIIYYN0SLeGq1FqWs="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "manhcuongsev",
+        "email": "manhcuongsev1993@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "manhcuongsev",
+            "email": "manhcuongsev1993@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1m_l4ng_lk_tk_1.0.0_1718268329697_0.6605809216840195"
+    },
+    "_hasShrinkwrap": false
+}
