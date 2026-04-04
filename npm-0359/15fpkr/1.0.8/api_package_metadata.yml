@@ -1,0 +1,45 @@
+{
+    "name": "15fpkr",
+    "version": "1.0.8",
+    "description": "15fpkr",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "jeffharris1300"
+    },
+    "license": "ISC",
+    "_id": "15fpkr@1.0.8",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-C0XdjqWwqNQqV3Yt33+Jb+6lDFVxMyqwwNVSShiATxHVTni2CMXFPIhLIRYMYOM2RCIOHk8DBRf9wq6sex3lYQ==",
+        "shasum": "60a86e07ac082d237f544d5f48c4953a04b78b15",
+        "tarball": "https://registry.npmjs.org/15fpkr/-/15fpkr-1.0.8.tgz",
+        "fileCount": 2,
+        "unpackedSize": 844,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIBSoAoVLU+zvrq90BHiql6Q+tQsopI60Y5gC/CXaWm2pAiEAr2ywTnLl1WqFB2L2CzDIEiR1rUrM4Yz7yNqgmjY6jd4="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jeffharris1300",
+        "email": "jeffharris1300@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jeffharris1300",
+            "email": "jeffharris1300@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/15fpkr_1.0.8_1683411711632_0.21996082510810955"
+    },
+    "_hasShrinkwrap": false
+}

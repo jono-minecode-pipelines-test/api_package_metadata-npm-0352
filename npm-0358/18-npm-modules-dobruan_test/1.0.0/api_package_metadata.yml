@@ -1,0 +1,44 @@
+{
+    "name": "18-npm-modules-dobruan_test",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "You need to implement an npm package that converts scores from the 100-point grading system to the ECTS format.",
+    "main": "ECTS.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "18-npm-modules-dobruan_test@1.0.0",
+    "_nodeVersion": "18.18.0",
+    "_npmVersion": "9.8.1",
+    "dist": {
+        "integrity": "sha512-hWJYPuw6c1gGBVPVzjQOuy+J3FEgncoklYyL9zN6reDIakbpQI5qN6MTzcM9Kd+LcxKEvRBILMPNuo7NFTaSWA==",
+        "shasum": "e6be0c53b824807b8b6e867638e328bc8b12d368",
+        "tarball": "https://registry.npmjs.org/18-npm-modules-dobruan_test/-/18-npm-modules-dobruan_test-1.0.0.tgz",
+        "fileCount": 10,
+        "unpackedSize": 16240,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDQat4eBBuDJ4WB+ajp2VvDFG98hP6IZ+SSvCS6QrNkcgIgDTMhZ3dMLUtpIKirK9Ei50JBHWYc8Iijg74ehYte2uQ="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "dobruan",
+        "email": "karpaty2007@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "dobruan",
+            "email": "karpaty2007@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/18-npm-modules-dobruan_test_1.0.0_1700657059574_0.9840428055850052"
+    },
+    "_hasShrinkwrap": false
+}

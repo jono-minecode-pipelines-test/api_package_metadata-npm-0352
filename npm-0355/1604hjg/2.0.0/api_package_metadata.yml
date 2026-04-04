@@ -1,0 +1,44 @@
+{
+    "name": "1604hjg",
+    "version": "2.0.0",
+    "description": "",
+    "main": "page.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1604hjg@2.0.0",
+    "_npmVersion": "5.6.0",
+    "_nodeVersion": "10.2.0",
+    "_npmUser": {
+        "name": "f1998",
+        "email": "1845379195@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-c3A0Mao/ih76YOYd2OiOQN+w/O4MVzjj2cBERquWISqzT3A6FGqjB8UbliPGED9p1X334MdPMs5EnctoV/6A/w==",
+        "shasum": "ba3da60f0f9461cb3eb6c2d417dbbf39380ca0a4",
+        "tarball": "https://registry.npmjs.org/1604hjg/-/1604hjg-2.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 493,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbF6lUCRA9TVsSAnZWagAAbS8P/jxcwUKIkAr9niumgwhP\n4z36+pU02mgAubp+Y/bsY7WU8o4KagzHDRpsw1laEIUy8JXLkw+1Bcdb203q\nRhB6MJacGf2jSB0vGq9NTaa0mrFH9IYpE2vTwh885W9FYCKbtP+FGXNFjk8m\n4Du47dWj5TYjNU4aMDakAIBBPHgD8XWYBRO4pZpKgIAJCB+GjapHl3I8Hjem\nrtxhpyeuiIuQpPLUVFZ5SFlUzcU09ZElKr81UFj3SqLJF9Q8skKR0XJxy0zt\nkHCfA9ZL80fq+/VKFsTzV143W4BHgW9lNXXJQ5iMHzcH21OG79/ofrsnooqp\nR4+LXC+WpwMk3Tnq7PC6VCtWq3PxesBAPlogln3vihc1F1Ai/+S/PSxlaVdD\ncmPq9nvdXG5qqZSBz/RK7y9VJ7k+uHFwty10jPh0WbN28o+D4OXyv3hGX0RP\nn9KkWhbeiZ9UdLwYAVP413k2THuz43F8tA/9Ll9SCnK3Lci+KgasGaQemcMR\ntL6PvPZ2AgTNTX7sFPbN2GD27OIZU5RJHDJhG2Ta4MB9IkCgJcyBu1TFnBi0\neGNwuTMgKT5I0pxJKBS4Us5Utul44tnyI1P+YTWC2uDhJcstFVK2gMYMLNcI\noxnTXBmSa2ZzygROVaUtYyxfzGvUFmGxuLyTC6+kR/Vn9qX1JN0hvKuv7Kms\nUMQT\r\n=y47Q\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC000hTjer/TccPUvUjlfqkyVH5bsSl+GT2pANmJZd2nwIhAO18R7i5lzu64nLXTGtK5SKY0sIROg2mYifgurCxb8mR"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "f1998",
+            "email": "1845379195@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1604hjg_2.0.0_1528277332650_0.9050418406649894"
+    },
+    "_hasShrinkwrap": false
+}
