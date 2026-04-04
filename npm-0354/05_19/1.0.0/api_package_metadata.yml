@@ -1,0 +1,49 @@
+{
+    "name": "05_19",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "body-parse": "^0.1.0",
+        "express": "^4.17.1"
+    },
+    "_id": "05_19@1.0.0",
+    "_nodeVersion": "14.16.1",
+    "_npmVersion": "6.14.12",
+    "dist": {
+        "integrity": "sha512-FMXeFdZNOWLTpaDgWUFwGi7Y0X5IBw1bp66Ch7skiMof6BhuzcDjOHAaZqIGNnMLn+3CSQHv49E2WisnubKdsQ==",
+        "shasum": "2a2339bccec65fe670ccbe0e6dbf63c4fea26630",
+        "tarball": "https://registry.npmjs.org/05_19/-/05_19-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1634,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgpHHkCRA9TVsSAnZWagAAWHkP+gJJ2IsXdtGg15iBoAaj\n1EWark14PN++Td2+du2xPhQqmb4A1NIeWwTAgb/xVwXXRI709wN/v40y6TTQ\nUHfVO3x632nU8efn6DH6oUVLzsi13Tv12v5ccuXWWblp6+0UTnkLWNFB4Qtr\nM+CxOac15s91zhf4KoEdqBhRUqu0meGPkNkbyRUMRlZR65Efnhs1VaY/w2wC\nfrbq5LjuVpJvlNImuzpVXwgAgJgJvJ6MOlhRFnSKedM+ljCRfikwQHXcLyb2\njK2P7KDvwY7OGsgktkZMPfiCQF227LCh8AnDAs4qOmdsP5GUuP3teMxSj7OK\nxc5ICybV+nW8QUeWDXTKbF1YQ7yh9AJ0R5evD5MH+bxCXOHkRJTZUye5xXHb\nH0ZUcueob7AnMAKEmLcDTrIZR3N9jvqTV6c1W99L0lPcRHfqHtsd1AsbNs7a\n2VWVrdltm5AUPJs85QtW4P4scavWUKUjEgjZa15/ISbFuARPmKOdnPEjRchB\nIZAbzxIt8QQRZ8i/OcIL4tFNVAmLuKEye5MysgsX4faMH7HAdYLEql0eZZFO\npW5xJZg4lwU6ikN22gNoy9xYmkgvzD8AOtJ6kkq8HZnmnhBwCNfrIAfK2FNz\n1tTjZSyM4v8GGVhrd1MrvqLdWQylZYKLMuKyTR9MCZQi/mDoYl6VgI5mhClW\nrx2e\r\n=Be4r\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCKjyv7XFdMilXxUC5VvhBz3qdcd4jLSLx50OiEfL3CmgIgPzPP3n+o0pdYOORzOWq+01jVR4jS5RsZc2iER20gjHc="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "devil_",
+        "email": "1450796179@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "devil_",
+            "email": "1450796179@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/05_19_1.0.0_1621389796499_0.135761680601582"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,45 @@
+{
+    "name": "03je3h",
+    "version": "3.1.5",
+    "description": "03je3h",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "georgecarter58i9"
+    },
+    "license": "ISC",
+    "_id": "03je3h@3.1.5",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-ZWCeQ/6eQMJZ6fjJo1EWvMKoO2RWZFA03MPfWIj+yqOhQyuxg6+KyY0CmEU4f3H4BGrhUe3mJ0ClM9oOACPBEw==",
+        "shasum": "32d36a58c12187bc126fe3c163198f30040bed71",
+        "tarball": "https://registry.npmjs.org/03je3h/-/03je3h-3.1.5.tgz",
+        "fileCount": 2,
+        "unpackedSize": 1084,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCV1/NAzdsk9KOYrc1MCYlPi50DmShCBsR56MnwrCT8KwIgRKQ5NIY8KOct09dd9u/6dpTgYez8BihFp1G+k3OXpC0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "georgecarter58i9",
+        "email": "georgecarter58i9@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "georgecarter58i9",
+            "email": "georgecarter58i9@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03je3h_3.1.5_1683376868503_0.5730238277385888"
+    },
+    "_hasShrinkwrap": false
+}
