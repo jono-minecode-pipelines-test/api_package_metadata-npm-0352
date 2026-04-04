@@ -1,0 +1,45 @@
+{
+    "name": "1810adhm",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1810adhm@1.0.0",
+    "_nodeVersion": "15.3.0",
+    "_npmVersion": "7.0.14",
+    "dist": {
+        "integrity": "sha512-60/Qp+6dDzdiiwJ4kNMExSU/fgOiDqS4V37laL45/tqatd358+eGgtr5pcsH4Ofg8f6v3aGuchz2BwiWcgv/HA==",
+        "shasum": "bc4b96d5d1545eacada436eb9e408c1147a28bd4",
+        "tarball": "https://registry.npmjs.org/1810adhm/-/1810adhm-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 265,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf1yorCRA9TVsSAnZWagAAFIUP/RGD7KpUsbzmvEun5967\nLNfZKS78wi+pWQRsRsL9x6V7Js3tGrmFo07hW4lwZAQWS30hC310f4eMkwfd\n4VeWujob9Qxzu7WMxkK0oaIxnki3GU14tzEkM3UsRnzsgfAWxXT/P+b6Nsr4\ntGOFT+aCV7rsIOtFiBjH6mUAhANuTFzKv5HiKSFDj4lI1c7m/JYOn15FEp3F\nIvTo8RzUfxaeUve0pW3C1WvNC0At0HbRkKJeoX9c+8hIm06pg0k4EHMV7ecj\nRnY7hubGWYA+xF29MHpjnUnr3e//+Gua6pU6RGjnMV9T3d4RaFUOixkMWL/p\nNm1+TyMXtxlu+/PqcNpayeUdHMobG+v4U+KoQj4sWAMCHp38kQ8+QqztXAi2\nMxha3yLfbpYXby8Hqypo3QbcTePfjUnMg+ztgHnrULOBwA+1tUIDZ6HmK8ic\niH0Lv50Pkbyew74VkXNHIqSHU5ug1mx0k7rv/tm33xG/jk/DV94mi2kbvXq3\n2cveiMv39LoIrK9HrLi3zbwa93rUvqvsKmxLClvRXtGQL0M5rebiv8bKJ/+l\nvcpKnsh+Qo/vByuIlrT1qd73vyUaqbPzBLXo/Zsdvl51hdV7YveMOyIeDTX2\nzyprf2LAJqJkoo3GTwGPE/6DqzeXi0DT7xAcyYYtyACBRFtymrg/CsFCX6yz\nT9f3\r\n=+EB5\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDcgUPYLL/4J5zzoz5xmhIC4FL4/B2PHXs9Zar1p7qPnwIhALR3OdrzgfCUysXGGyu5OP5PxnynVAvgPuSt3AESFB9l"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "dasiy",
+        "email": "dhmforever181@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "dasiy",
+            "email": "dhmforever181@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1810adhm_1.0.0_1607936554831_0.16181267664323218"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,55 @@
+{
+    "name": "198_todo_list_haseeb",
+    "version": "1.0.0",
+    "main": "app.js",
+    "type": "module",
+    "bin": {
+        "198_todo_list_haseeb": "app.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.7"
+    },
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.19"
+    },
+    "_id": "198_todo_list_haseeb@1.0.0",
+    "_nodeVersion": "20.12.2",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-//nFyf/auNHSnwrpBRkCVVw/q0mW7+WP253ZZE4cZtLt18/YNAOwEAMyWK8MhVni+SnkjdkqlRNF+pTAkt1CTg==",
+        "shasum": "db42287511cd8786fea3a72a43e5d982c77e621c",
+        "tarball": "https://registry.npmjs.org/198_todo_list_haseeb/-/198_todo_list_haseeb-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 16356,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCoLeOI+cx8OvBJVuXEm1pSwA49aqF29inVE8d9xX27cgIgfb5vErmAsAdxZLLP1ADrPO9z9m3sL8T1fjpNUz4fhmk="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "syed_abdul_haseeb011",
+        "email": "femidahaseeb7@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "syed_abdul_haseeb011",
+            "email": "femidahaseeb7@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/198_todo_list_haseeb_1.0.0_1713297655597_0.10478027063710615"
+    },
+    "_hasShrinkwrap": false
+}

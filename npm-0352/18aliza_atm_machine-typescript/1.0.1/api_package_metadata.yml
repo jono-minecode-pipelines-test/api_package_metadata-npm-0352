@@ -1,0 +1,54 @@
+{
+    "name": "18aliza_atm_machine-typescript",
+    "version": "1.0.1",
+    "description": "ATM MACHINE TOOL",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "18aliza_atm_machine-typescript": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.3.2"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "18aliza_atm_machine-typescript@1.0.1",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-ZHwxoVpFpwZrSdIN8VBxp72tlrttedMQhbQRerwhX5iaYEkkvBneNg9Ml25cA22URWM0O7EFhCAVljxBO+Dg5g==",
+        "shasum": "f88c4bf7e59ac7967d47a04860fb6e492224ba38",
+        "tarball": "https://registry.npmjs.org/18aliza_atm_machine-typescript/-/18aliza_atm_machine-typescript-1.0.1.tgz",
+        "fileCount": 5,
+        "unpackedSize": 14911,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCeP8Z6IT+F1DRXC07ca4Oq7SG+/Hrsvg5RHy6EiHd/NQIgeFKFXZExyQ8IcDMVHNlB98CdZN9lcx/oAql+kJKCFk4="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "alizasheikh",
+        "email": "alizasheikh.1224@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "alizasheikh",
+            "email": "alizasheikh.1224@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/18aliza_atm_machine-typescript_1.0.1_1720012843276_0.1031405645841621"
+    },
+    "_hasShrinkwrap": false
+}
